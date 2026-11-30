@@ -1,3 +1,4 @@
+import math
 import os
 import sys
 
@@ -1110,45 +1111,55 @@ def clean_opts(options):
 
 
 def parse_dimensions(dimensionsStr):
-    x, y = dimensionsStr.upper().split("X", 1)
-    return (float(x) * cm, float(y) * cm)
+    try:
+        x, y = (float(v) for v in dimensionsStr.upper().split("X", 1))
+    except ValueError:
+        raise ValueError(
+            f"Invalid dimensions '{dimensionsStr}', expected '<width>x<height>' in cm"
+        )
+    if not all(math.isfinite(v) and v >= 0 for v in (x, y)):
+        raise ValueError(f"Invalid dimensions '{dimensionsStr}', must be >= 0")
+    return (x * cm, y * cm)
 
 
 def parse_papersize(spec):
     papersize = None
     if not spec:
         if os.path.exists("/etc/papersize"):
-            papersize = open("/etc/papersize").readline().upper()
+            papersize = open("/etc/papersize").readline().strip().upper()
         else:
             papersize = "LETTER"
     else:
         papersize = spec.upper()
 
+    named = getattr(pagesizes, papersize, None)
+    if isinstance(named, tuple):
+        return named
     try:
-        paperwidth, paperheight = getattr(pagesizes, papersize)
-    except AttributeError:
-        try:
-            paperwidth, paperheight = parse_dimensions(papersize)
-            logger.info(
-                (
-                    f"Using custom paper size, {paperwidth / cm:.2f}cm x {paperheight / cm:.2f}cm"
-                )
-            )
-        except ValueError:
-            paperwidth, paperheight = pagesizes.LETTER
+        paperwidth, paperheight = parse_dimensions(papersize)
+    except ValueError:
+        if not spec:
+            # unusable system default, not the user's fault
+            return pagesizes.LETTER
+        raise ValueError(
+            f"Invalid paper size '{spec}', expected a name like A4 or LETTER, "
+            "or '<width>x<height>' in cm"
+        )
+    logger.info(
+        f"Using custom paper size, {paperwidth / cm:.2f}cm x {paperheight / cm:.2f}cm"
+    )
     return paperwidth, paperheight
 
 
 def parse_cardsize(spec, sleeved):
-    spec = spec.upper()
-    if spec == "SLEEVED" or sleeved:
+    if spec.upper() == "SLEEVED" or sleeved:
         dominionCardWidth, dominionCardHeight = (9.4 * cm, 6.15 * cm)
         logger.info(
             (
                 f"Using sleeved card size, {dominionCardWidth / cm:.2f}cm x {dominionCardHeight / cm:.2f}cm"
             )
         )
-    elif spec in ["NORMAL", "UNSLEEVED"]:
+    elif spec.upper() in ["NORMAL", "UNSLEEVED"]:
         dominionCardWidth, dominionCardHeight = (9.1 * cm, 5.9 * cm)
         logger.info(
             (
@@ -1157,6 +1168,8 @@ def parse_cardsize(spec, sleeved):
         )
     else:
         dominionCardWidth, dominionCardHeight = parse_dimensions(spec)
+        if not (dominionCardWidth > 0 and dominionCardHeight > 0):
+            raise ValueError(f"Invalid card size '{spec}', must be > 0")
         logger.info(
             (
                 f"Using custom card size, {dominionCardWidth / cm:.2f}cm x {dominionCardHeight / cm:.2f}cm"

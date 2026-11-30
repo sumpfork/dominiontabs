@@ -1,6 +1,7 @@
+import pytest
 from reportlab.lib.units import cm
 
-from domdiv import config_options, main
+from domdiv import config_options, db, main
 
 
 def test_horizontal():
@@ -79,3 +80,27 @@ def test_set_icon():
     options = config_options.parse_opts(["--set-icon=tab", "--set-icon=body-top"])
     options = config_options.clean_opts(options)
     assert set(options.set_icon) == {"tab", "body-top"}
+
+
+@pytest.mark.parametrize(
+    "args, message",
+    [
+        (["--papersize", "gibberish"], "Invalid paper size"),
+        (["--papersize", "21x-3"], "Invalid paper size"),
+        (["--size", "foo"], "Invalid dimensions"),
+        (["--size", "0x0"], "Invalid card size"),
+        (["--minmargin", "1"], "Invalid dimensions"),
+        (["--papersize", "2x2"], "don't fit on the page"),
+    ],
+)
+def test_bad_sizes(args, message):
+    options = config_options.clean_opts(config_options.parse_opts(args))
+    with pytest.raises(ValueError, match=message):
+        main.calculate_layout(options)
+
+
+def test_huge_page_is_fast():
+    # used to loop over every slot on the page, hanging for huge custom paper sizes
+    options = config_options.parse_opts(["--papersize", "3000000x300000"])
+    options = config_options.clean_opts(options)
+    main.calculate_layout(options, db.read_card_data(options))

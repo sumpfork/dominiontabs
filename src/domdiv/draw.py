@@ -2389,12 +2389,13 @@ class DividerDrawer(object):
             options.minHorizontalMargin = options.minmarginheight
             options.minVerticalMargin = options.minmarginwidth
 
-        assert options.numDividersVertical > 0, (
-            "Could not vertically fit the divider on the page"
-        )
-        assert options.numDividersHorizontal > 0, (
-            "Could not horizontally fit the divider on the page"
-        )
+        if options.numDividersVertical <= 0 or options.numDividersHorizontal <= 0:
+            raise ValueError(
+                f"The dividers ({options.dividerWidthReserved / cm:.2f}cm x "
+                f"{options.dividerHeightReserved / cm:.2f}cm) don't fit on the page "
+                f"({options.paperwidth / cm:.2f}cm x {options.paperheight / cm:.2f}cm) "
+                "with its margins"
+            )
 
         if not options.fixedMargins:
             # dynamically max margins
@@ -2551,28 +2552,27 @@ class DividerDrawer(object):
             page = []
             last_item = len(pageItems) - 1
             last_row = (rows - 1) - (last_item // columns)
-            for i in range(numPerPage):
-                if pageItems and i < len(pageItems):
-                    # Given a CardPlot object called item, its number on the page, and the page number
-                    # Return/set the items x,y,rotation, crop mark settings, and page number
-                    # For x,y assume the canvas has already been adjusted for the margins
-                    x = i % columns
-                    y = (rows - 1) - (i // columns)
-                    pageItems[i].x = x * options.dividerWidthReserved
-                    pageItems[i].y = y * options.dividerHeightReserved
-                    pageItems[i].cropOnTop = (y == rows - 1) or RoomForCropV
-                    pageItems[i].cropOnBottom = (
-                        (y == last_row)
-                        or (y == last_row + 1 and x > last_item % columns)
-                        or RoomForCropV
-                    )
-                    pageItems[i].cropOnLeft = (x == 0) or RoomForCropH
-                    pageItems[i].cropOnRight = (
-                        (x == columns - 1) or (i == last_item) or RoomForCropH
-                    )
-                    # pageItems[i].rotation = 0
-                    pageItems[i].page = pageNum + 1
-                    page.append(pageItems[i])
+            for i, item in enumerate(pageItems):
+                # Given a CardPlot object called item, its number on the page, and the page number
+                # Return/set the items x,y,rotation, crop mark settings, and page number
+                # For x,y assume the canvas has already been adjusted for the margins
+                x = i % columns
+                y = (rows - 1) - (i // columns)
+                item.x = x * options.dividerWidthReserved
+                item.y = y * options.dividerHeightReserved
+                item.cropOnTop = (y == rows - 1) or RoomForCropV
+                item.cropOnBottom = (
+                    (y == last_row)
+                    or (y == last_row + 1 and x > last_item % columns)
+                    or RoomForCropV
+                )
+                item.cropOnLeft = (x == 0) or RoomForCropH
+                item.cropOnRight = (
+                    (x == columns - 1) or (i == last_item) or RoomForCropH
+                )
+                # item.rotation = 0
+                item.page = pageNum + 1
+                page.append(item)
 
             pages.append((options.horizontalMargin, options.verticalMargin, page))
         return pages
