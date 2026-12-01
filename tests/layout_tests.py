@@ -104,3 +104,17 @@ def test_huge_page_is_fast():
     options = config_options.parse_opts(["--papersize", "3000000x300000"])
     options = config_options.clean_opts(options)
     main.calculate_layout(options, db.read_card_data(options))
+
+
+@pytest.mark.parametrize(
+    "args",
+    [
+        ["--linewidth", "nan"],
+        ["--front-offset=-inf"],
+        ["--tabwidth", "inf"],
+        ["--tabwidth", "0.1"],
+    ],
+)
+def test_bad_floats_rejected(args):
+    with pytest.raises(SystemExit):
+        config_options.parse_opts(args)

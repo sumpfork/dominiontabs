@@ -1,3 +1,4 @@
+import argparse
 import math
 import os
 import sys
@@ -39,6 +40,21 @@ EXPANSION_GLOBAL_GROUP = "extras"
 def add_opt(options, option, value):
     assert not hasattr(options, option)
     setattr(options, option, value)
+
+
+def finite_float(s):
+    """argparse type: like float, but rejects nan and inf."""
+    v = float(s)
+    if not math.isfinite(v):
+        raise ValueError(s)
+    return v
+
+
+def tab_width(s):
+    v = finite_float(s)
+    if v < 0.5:
+        raise argparse.ArgumentTypeError(f"tab width must be at least 0.5cm, got {s}")
+    return v
 
 
 def build_parser():
@@ -111,13 +127,13 @@ def build_parser():
     )
     group_basic.add_argument(
         "--debt-cost",
-        type=float,
+        type=finite_float,
         default=None,
         help="Debt multiplier for weighted cost sorting; omitted by default.",
     )
     group_basic.add_argument(
         "--potion-cost",
-        type=float,
+        type=finite_float,
         default=None,
         help="Potion multiplier for weighted cost sorting; omitted by default.",
     )
@@ -214,7 +230,7 @@ def build_parser():
     )
     group_tab.add_argument(
         "--tabwidth",
-        type=float,
+        type=tab_width,
         default=4.0,
         help="Width in cm of stick-up tab (ignored if --tab_side is 'full' or --tabs_only is used).",
     )
@@ -244,7 +260,7 @@ def build_parser():
     )
     group_tab.add_argument(
         "--tab-artwork-opacity",
-        type=float,
+        type=finite_float,
         default=1.0,
         help="Multiply opacity of tab background art by this value; "
         "can be used to make text show up clearer on dark backrounds, "
@@ -609,14 +625,14 @@ def build_parser():
     )
     group_wrapper.add_argument(
         "--head-height",
-        type=float,
+        type=finite_float,
         default=0.0,
         help="Height of the top panel in centimeters "
         "(a value of 0 uses tab height or card height as appropriate).",
     )
     group_wrapper.add_argument(
         "--tail-height",
-        type=float,
+        type=finite_float,
         default=0.0,
         help="Height of the bottom panel in centimeters "
         "(a value of 0 uses tab height or card height as appropriate).",
@@ -635,7 +651,7 @@ def build_parser():
     )
     group_wrapper.add_argument(
         "--thickness",
-        type=float,
+        type=finite_float,
         default=2.0,
         help="Thickness of a stack of 60 cards (Copper) in centimeters. "
         "Typically unsleeved cards are 2.0, thin sleeved cards are 2.4, and thick sleeved cards are 3.2. "
@@ -663,13 +679,13 @@ def build_parser():
     )
     group_wrapper.add_argument(
         "--notch-length",
-        type=float,
+        type=finite_float,
         default=0.0,
         help="Sets the length of thumb notches in centimeters.",
     )
     group_wrapper.add_argument(
         "--notch-height",
-        type=float,
+        type=finite_float,
         default=0.0,
         help="Sets the height of thumb notches in centimeters.",
     )
@@ -692,47 +708,47 @@ def build_parser():
     )
     group_printing.add_argument(
         "--linewidth",
-        type=float,
+        type=finite_float,
         default=0.1,
         help="Width of lines for card outlines and crop marks.",
     )
     group_printing.add_argument(
         "--front-offset",
-        type=float,
+        type=finite_float,
         dest="front_offset",
         default=0,
         help="Front page horizontal offset points to shift to the right. Only needed for some printers.",
     )
     group_printing.add_argument(
         "--front-offset-height",
-        type=float,
+        type=finite_float,
         dest="front_offset_height",
         default=0,
         help="Front page vertical offset points to shift upward. Only needed for some printers.",
     )
     group_printing.add_argument(
         "--back-offset",
-        type=float,
+        type=finite_float,
         dest="back_offset",
         default=0,
         help="Back page horizontal offset points to shift to the right. Only needed for some printers.",
     )
     group_printing.add_argument(
         "--back-offset-height",
-        type=float,
+        type=finite_float,
         dest="back_offset_height",
         default=0,
         help="Back page vertical offset points to shift upward. Only needed for some printers.",
     )
     group_printing.add_argument(
         "--vertical-gap",
-        type=float,
+        type=finite_float,
         default=0.0,
         help="Vertical gap between dividers in centimeters.",
     )
     group_printing.add_argument(
         "--horizontal-gap",
-        type=float,
+        type=finite_float,
         default=0.0,
         help="Horizontal gap between dividers in centimeters.",
     )
@@ -774,13 +790,13 @@ def build_parser():
     )
     group_printing.add_argument(
         "--cropmarkLength",
-        type=float,
+        type=finite_float,
         default=0.2,
         help="Length of actual drawn cropmark in centimeters.",
     )
     group_printing.add_argument(
         "--cropmarkSpacing",
-        type=float,
+        type=finite_float,
         default=0.1,
         help="Spacing between card and the start of the cropmark in centimeters.",
     )
