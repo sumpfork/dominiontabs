@@ -1814,10 +1814,8 @@ class DividerDrawer(object):
             ):
                 self.canvas.setFillColorRGB(1, 1, 1)
 
-            if (
-                "Night" in card.types
-                and "Duration" in card.types
-                and "Action" not in card.types
+            if "Night" in card.types and (
+                "Duration" in card.types or "Action" in card.types
             ):
                 self.drawDropShadow(
                     line, fontSize, w, h, (tabWidth, tabHeight), textHeight, style=style
