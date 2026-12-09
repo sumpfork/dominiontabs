@@ -247,7 +247,9 @@ class Card(object):
         elif not self.cost:
             c_cost = 0  # if no cost, treat as 0
         elif "*" in self.cost:
-            c_cost = 998  # make it a really big number
+            c_cost = 990 + int(
+                self.cost.split("*")[0]
+            )  # make it a really big number but still ensure proper ordering
         else:
             try:
                 c_cost = int(self.cost)
