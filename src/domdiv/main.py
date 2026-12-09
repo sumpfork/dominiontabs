@@ -57,7 +57,7 @@ class CardSorter(object):
 
         if order == "global":
             self.sort_key = self.by_global_sort_key
-        elif order == "colour":
+        elif order == "colour" or order == "color":
             self.sort_key = self.by_colour_sort_key
         elif order == "cost":
             self.sort_key = self.by_cost_sort_key
@@ -135,6 +135,7 @@ class CardSorter(object):
         return (
             card.cardset,
             int(card.isExpansion()),
+            self.baseIndex(card.name),
             card.cost_sort_key(debt_cost=self.debt_cost, potion_cost=self.potion_cost),
             self.get_card_name_sort_key(card.name),
         )
