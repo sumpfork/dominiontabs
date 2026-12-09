@@ -1,10 +1,11 @@
 import functools
+import math
 import numbers
 import os
 import re
 
 from loguru import logger
-from PIL import Image, ImageEnhance
+from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
 from reportlab.lib.enums import TA_CENTER, TA_JUSTIFY, TA_LEFT
 from reportlab.lib.styles import getSampleStyleSheet
 from reportlab.lib.units import cm
@@ -475,6 +476,7 @@ class DividerDrawer(object):
     HEAD, SPINE, BODY, TAIL = range(200, 204)  # panel identifiers
     LABEL_HEIGHT = DEFAULT_TAB_HEIGHT_CM * cm
     SET_ICON_SIZE = 10
+    registeredFonts = {}
 
     def __init__(self, options=None):
         self.canvas = None
@@ -707,6 +709,7 @@ class DividerDrawer(object):
                 )
             )
             registered[font] = fontpath
+        self.registeredFonts = registered
 
     def drawTextPages(self, pages, margin=1.0, fontsize=10, leading=10, spacer=0.05):
         s = getSampleStyleSheet()["BodyText"]
@@ -1810,9 +1813,79 @@ class DividerDrawer(object):
                 and "Duration" not in card.types
             ):
                 self.canvas.setFillColorRGB(1, 1, 1)
+
+            if (
+                "Night" in card.types
+                and "Duration" in card.types
+                and "Action" not in card.types
+            ):
+                self.drawDropShadow(
+                    line, fontSize, w, h, (tabWidth, tabHeight), textHeight, style=style
+                )
+
             self.drawSmallCaps(line, fontSize, w, h, style=style)
 
         self.canvas.restoreState()
+
+    def drawDropShadow(self, text, fontSize, x, y, tabSize, textHeight, style="Name"):
+        scale = 18  # scale factor (pt->px) for the PIL image, to get good resolution on the blur effect
+
+        text = text.replace("'", "’")
+        text, caps, small, font = self.smallCapsConfig(text, fontSize, style)
+        line_width = self.nameWidth(text, fontSize, style)
+
+        pilcaps = ImageFont.truetype(
+            "src/domdiv/" + self.registeredFonts[font], caps * scale
+        )
+        pilsmall = ImageFont.truetype(
+            "src/domdiv/" + self.registeredFonts[font], small * scale
+        )
+
+        im = Image.new(
+            "RGBA",
+            (math.floor(tabSize[0] * scale), math.floor(tabSize[1] * scale)),
+            color=(255, 255, 255, 0),
+        )
+        d = ImageDraw.Draw(im)
+
+        text_x = x
+        text_y = im.height - (y * scale)  # + (caps * scale * 0.05)
+
+        for i, word in enumerate(text.split()):
+            if i != 0:
+                d.text((text_x * scale, text_y), " ", "#fff", pilcaps, anchor="ls")
+                text_x += pdfmetrics.stringWidth(" ", font, caps)
+            if small == caps:
+                for char in word:
+                    d.text((text_x * scale, text_y), char, "#fff", pilcaps, anchor="ls")
+                    text_x += pdfmetrics.stringWidth(char, font, caps)
+            else:
+                d.text((text_x * scale, text_y), word[0], "#fff", pilcaps, anchor="ls")
+                text_x += pdfmetrics.stringWidth(word[0], font, caps)
+                for char in word[1:]:
+                    d.text(
+                        (text_x * scale, text_y), char, "#fff", pilsmall, anchor="ls"
+                    )
+                    text_x += pdfmetrics.stringWidth(char, font, small)
+
+        im = im.filter(ImageFilter.MinFilter(size=3))
+        im = im.filter(ImageFilter.GaussianBlur(radius=20))
+        # im = im.filter(ImageFilter.BoxBlur(radius=35))
+        from io import BytesIO
+
+        imageBytes = BytesIO()
+        im.save(imageBytes, "PNG")
+        imageBytes.seek(0)
+        imr = ImageReader(imageBytes)
+
+        self.canvas.drawImage(
+            imr,
+            0,
+            0,
+            width=tabSize[0],
+            height=tabSize[0] * im.height / im.width,
+            mask="auto",
+        )
 
     def drawSmallCaps(self, text, fontSize, x, y, rightAlign=False, style="Name"):
         # Print small caps text, simulating it if necessary
