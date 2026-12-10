@@ -67,6 +67,7 @@ class CardSorter(object):
             self.sort_key = self.by_expansion_kingdom_sort_key
         else:
             self.sort_key = self.by_expansion_sort_key
+        # do not check for "cardlist" here as this does not need a sort key
 
         self.baseOrder = [
             "Copper",
@@ -532,8 +533,8 @@ def filter_sort_cards(cards: list[Card], options) -> list[Card]:
     cards = add_card_text(cards, options.language)
 
     # Get list of cards from a file
+    cardlist = []  # we may need this later
     if options.cardlist:
-        cardlist = set()
         cardlist_exclude = set()
         with open(options.cardlist) as cardfile:
             for line in cardfile:
@@ -543,7 +544,7 @@ def filter_sort_cards(cards: list[Card], options) -> list[Card]:
                 elif line.startswith("-"):
                     cardlist_exclude.add(line.lstrip("- \t"))
                 else:
-                    cardlist.add(line.lstrip("+ \t"))
+                    cardlist.append(line.lstrip("+ \t"))
         if cardlist_exclude:
             cards = [card for card in cards if card.name not in cardlist_exclude]
         if cardlist:
@@ -691,7 +692,26 @@ def filter_sort_cards(cards: list[Card], options) -> list[Card]:
             cards = keep_cards
 
     # Now sort what is left
-    cards.sort(key=cardSorter)
+    if options.order == "cardlist" and options.cardlist:
+        # cards already contains only cards specified in cardlist
+        sorted_cards = []
+        for card_name in cardlist:
+            for c in cards:
+                if c.name == card_name:
+                    sorted_cards.append(c)
+                    break
+        cards = sorted_cards
+    else:
+        cards.sort(key=cardSorter)
+
+    if options.output_cardlist:
+        with open(options.output_cardlist, "w", encoding="utf-8") as cardfile:
+            card_set = ""
+            for card in cards:
+                if card.cardset != card_set:
+                    card_set = card.cardset
+                    cardfile.write(f"\n# {card_set}\n")
+                cardfile.write(f"+{card.name}\n")
 
     return cards
 
