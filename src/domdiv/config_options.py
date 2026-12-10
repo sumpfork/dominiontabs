@@ -30,7 +30,15 @@ SPINE_CHOICES = ["name", "types", "tab", "blank"]
 
 EDITION_CHOICES = ["1", "2", "latest", "upgrade", "removed", "all"]
 
-ORDER_CHOICES = ["expansion", "global", "colour", "cost", "cost-alpha", "kingdom"]
+ORDER_CHOICES = [
+    "expansion",
+    "global",
+    "colour",
+    "cost",
+    "cost-alpha",
+    "kingdom",
+    "cardlist",
+]
 
 EXPANSION_GLOBAL_GROUP = "extras"
 DEFAULT_TAB_WIDTH_CM = 4.0
@@ -109,7 +117,8 @@ def build_parser():
         " 'kingdom' will sort by expansion, then card name of all kingdom cards (with dividers), then card name of all non-kingdom cards;"
         " 'colour' will sort by card type, then card name;"
         " 'cost' will sort by expansion, then card cost, then name;"
-        " 'cost-alpha' will sort by cost, then name, mixing expansions.",
+        " 'cost-alpha' will sort by cost, then name, mixing expansions."
+        " 'cardlist' will sort by the order of cards in a file specified by --cardlist if given.",
     )
     group_basic.add_argument(
         "--debt-cost",
@@ -848,6 +857,12 @@ def build_parser():
         " To include a card, add its card name on a line.  The name can optionally be preceeded by '+'."
         " To exclude a card, add its card name on a line preseeded by a '-'"
         " If any card is included by this method, only cards specified in this file will be printed.",
+    )
+    group_special.add_argument(
+        "--output-cardlist",
+        help="Path to file to write the card list after grouping and ordering."
+        " This file can be used with the --cardlist and --order 'cardlist' arguments to manually change order."
+        " If doing so, make sure to reuse all other arguments as when you created this file.",
     )
     group_special.add_argument(
         "-c",
