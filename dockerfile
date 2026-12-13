@@ -1,9 +1,9 @@
-FROM python:3.10-slim AS compile-image
+FROM python:3.13-slim AS compile-image
 
 # Add git for hooks
 RUN apt-get update && apt-get install -y --no-install-recommends python3-icu git
 
-COPY --from=ghcr.io/astral-sh/uv:0.7.2 /uv /uvx /bin/
+COPY --from=ghcr.io/astral-sh/uv:0.13.15 /uv /uvx /bin/
 
 # Set the working directory in the container (creating it in the process)
 WORKDIR /app
