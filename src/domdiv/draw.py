@@ -476,12 +476,12 @@ class DividerDrawer(object):
     HEAD, SPINE, BODY, TAIL = range(200, 204)  # panel identifiers
     LABEL_HEIGHT = DEFAULT_TAB_HEIGHT_CM * cm
     SET_ICON_SIZE = 10
-    registeredFonts = {}
 
     def __init__(self, options=None):
         self.canvas = None
         self.pages = None
         self.options = options
+        self.registeredFonts = {}
 
     def draw(self, cards=None, options=None):
         if cards is None:
@@ -709,7 +709,11 @@ class DividerDrawer(object):
                 )
             )
             registered[font] = fontpath
-        self.registeredFonts = registered
+            self.registeredFonts[font] = (
+                fontpath
+                if is_local
+                else str(resource_handling.get_resource_filepath(fontpath))
+            )
 
     def drawTextPages(self, pages, margin=1.0, fontsize=10, leading=10, spacer=0.05):
         s = getSampleStyleSheet()["BodyText"]
@@ -1832,12 +1836,8 @@ class DividerDrawer(object):
         text, caps, small, font = self.smallCapsConfig(text, fontSize, style)
         line_width = self.nameWidth(text, fontSize, style)
 
-        pilcaps = ImageFont.truetype(
-            "src/domdiv/" + self.registeredFonts[font], caps * scale
-        )
-        pilsmall = ImageFont.truetype(
-            "src/domdiv/" + self.registeredFonts[font], small * scale
-        )
+        pilcaps = ImageFont.truetype(self.registeredFonts[font], caps * scale)
+        pilsmall = ImageFont.truetype(self.registeredFonts[font], small * scale)
 
         im = Image.new(
             "RGBA",
