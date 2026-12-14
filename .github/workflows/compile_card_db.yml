@@ -23,8 +23,8 @@ jobs:
             core.setOutput('base_branch', baseBranch);
       - uses: actions/setup-python@v6
         with:
-          python-version: "3.10"
-      - uses: astral-sh/setup-uv@v6
+          python-version: "3.13"
+      - uses: astral-sh/setup-uv@v10.4.2
       - run: uv sync
       - name: Update Languages
         run: uv run doit update_languages
