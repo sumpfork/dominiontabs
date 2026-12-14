@@ -1818,14 +1818,14 @@ class DividerDrawer(object):
                 "Duration" in card.types or "Action" in card.types
             ):
                 self.drawDropShadow(
-                    line, fontSize, w, h, (tabWidth, tabHeight), textHeight, style=style
+                    line, fontSize, w, h, (tabWidth, tabHeight), style=style
                 )
 
             self.drawSmallCaps(line, fontSize, w, h, style=style)
 
         self.canvas.restoreState()
 
-    def drawDropShadow(self, text, fontSize, x, y, tabSize, textHeight, style="Name"):
+    def drawDropShadow(self, text, fontSize, x, y, tabSize, style="Name"):
         scale = 18  # scale factor (pt->px) for the PIL image, to get good resolution on the blur effect
 
         text = text.replace("'", "’")
