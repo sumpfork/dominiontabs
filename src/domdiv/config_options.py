@@ -860,9 +860,9 @@ def build_parser():
     )
     group_special.add_argument(
         "--output-cardlist",
-        help="Path to file to write the card list after grouping and ordering."
-        " This file can be used with the --cardlist and --order 'cardlist' arguments to manually change order."
-        " If doing so, make sure to reuse all other arguments as when you created this file.",
+        help="Path to file to write the card list after sorting."
+        " This file can be used with the --cardlist and --order 'cardlist' arguments in a later call to manually change order."
+        " If doing so, make sure to reuse all other arguments as when you created this file. Handle with care.",
     )
     group_special.add_argument(
         "-c",
