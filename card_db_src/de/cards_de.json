@@ -145,8 +145,8 @@
         "name": "Kunsthandwerker"
     },
     "Artisan": {
-        "description": "Nimm eine Karte auf deine Hand, die bis zu 5 Coins kostet.<n>Lege eine deiner Handkarten auf deinen Nachziehstapel.",
-        "extra": "Nimm eine Karte vom Vorrat, die zu diesem Zeitpunkt maximal 5 kostet.<n>Du darfst kein zusätzliches _ Coin&nbsp; einsetzen, um dir eine teurere Karte zu nehmen.<n>Außer _ Coin&nbsp; darf die Karte keine zusätzlichen Kosten enthalten.<n>Du darfst dir zum Beispiel keine Karte mit Trank (aus Alchemie) oder Schulden (aus Empires) in den Kosten nehmen.<n>Die genommene Karte nimmst du direkt auf die Hand.<n>Anschließend legst du eine beliebige Handkarte (das kann die gerade genommene oder eine andere sein) oben auf deinen Nachziehstapel.",
+        "description": "Nimm eine Karte auf deine Hand, die bis zu 5 Coins kostet.<br>Lege eine Handkarte auf deinen Nachziehstapel.",
+        "extra": "Nimm eine Karte vom Vorrat, die zu diesem Zeitpunkt maximal 5 Coin kostet. Du darfst kein zusätzliches _ Coin einsetzen, um dir eine teurere Karte zu nehmen. Außer _ Coin darf die Karte keine zusätzlichen Kosten enthalten.<br>Du darfst dir zum Beispiel keine Karte mit Potion (aus Alchemie) oder Debt (aus Empires) in den Kosten nehmen.<n>Die genommene Karte nimmst du direkt auf die Hand.<n>Anschließend legst du eine beliebige Handkarte (das kann die gerade genommene oder eine andere sein) oben auf deinen Nachziehstapel.",
         "name": "Töpferei"
     },
     "Artist": {
@@ -204,7 +204,7 @@
         "name": "Nomadenstamm"
     },
     "Bandit": {
-        "description": "Nimm ein Gold. Jeder Mitspieler deckt die obersten 2 Karten seines Nachziehstapels auf, entsorgt eine aufgedeckte Geldkarte außer Kupfer, und legt den Rest ab.",
+        "description": "Nimm ein Gold.<br>Jeder Mitspieler deckt die obersten 2 Karten seines Nachziehstapels auf, entsorgt eine aufgedeckte Geldkarte nach seiner Wahl - außer Kupfer - und legt den Rest ab.",
         "extra": "Zuerst nimmst du ein Gold vom Vorrat und legst es auf deinen Ablagestapel.<n>Dann deckt jeder Mitspieler - beginnend bei deinem linken Mitspieler - die obersten zwei Karten seines Nachziehstapels auf.<n>Deckt ein Spieler zwei Geldkarten (auch ggf. kombinierte) außer Kupfer auf, muss er eine davon entsorgen.<n>Dabei darf er selbst entscheiden, welche Geldkarte er entsorgt.<n>Die andere Geldkarte wird - genauso wie alle anderen Karten - abgelegt.<n>Deckt ein Spieler eine Geldkarte außer Kupfer sowie eine andere Karte (z.B. ein Kupfer oder eine beliebige Aktionskarte) auf, wird diese Geldkarte entsorgt.<n>Die andere aufgedeckte Karte wird abgelegt.",
         "name": "Banditin"
     },
@@ -239,7 +239,7 @@
         "name": "Barbar"
     },
     "Bard": {
-        "description": "+2 Coins<br>Empfange eine Gabe.",
+        "description": "+2 Coins<n>Empfange eine Gabe.",
         "extra": "Um die Gabe zu empfangen, decke die oberste Gabe des Gaben-Stapels auf, empfange die Gabe und lege sie (außer die Gabe sagt dir etwas anderes) auf den separaten Gaben-Ablagestapel.",
         "name": "Minnesängerin"
     },
@@ -269,7 +269,7 @@
         "name": "Basilika"
     },
     "Bat": {
-        "description": "Entsorge bis zu 2 Handkarten. Wenn du mindestens 1 Karte entsorgt hast, tausche diese Karte in eine Vampirin ein.<br><br><i>(Diese Karte gehört nicht zum Vorrat.)</i>",
+        "description": "Entsorge bis zu 2 Handkarten. Wenn du mindestens 1 Karte entsorgt hast, tausche diese Karte in eine Vampirin ein.<n><i>(Diese Karte gehört nicht zum Vorrat.)</i>",
         "extra": "Diese Karte kann nicht gekauft werden - sie kann nur durch die Anweisung auf der Königreichkarte VAMPIRIN genommen werden. Diese Karte ist eine Nachtkarte und kann nur in der Nachtphase ausgespielt werden. Wenn du diese FLEDERMAUS in eine VAMPIRIN eintauschst, lege die FLEDERMAUS zurück auf ihren Stapel. Ist keine VAMPIRIN mehr im Vorrat vorhanden, kannst du die FLEDERMAUS nicht eintauschen, du kannst sie aber trotzdem ausspielen und Karten entsorgen.",
         "name": "Fledermaus"
     },
@@ -384,7 +384,7 @@
         "name": "Mittelsmann"
     },
     "Bureaucrat": {
-        "description": "Nimm ein Silber auf deinen Nachziehstapel.<n>Jeder Mitspieler deckt eine Punktekarte aus seiner Hand auf und legt sie auf seinen Nachziehstapel (oder deckt auf, dass er keine Punktekarte auf der Hand hat).",
+        "description": "Nimm ein Silber und lege es auf deinen Nachziehstapel.<br>Jeder Mitspieler muss eine Punktekarte aus seiner Hand aufdecken und sie auf seinen Nachziehstapel legen. Spieler, die keine Punktekarte auf der Hand haben, müssen ihre Kartenhand vorzeigen.",
         "extra": "Ist dein Nachziehstapel aufgebraucht, wenn du diese Karte spielst, legst du die Silberkarte verdeckt ab. Sie bildet dann deinen Nachziehstapel. Das Gleiche gilt für alle Mitspieler, die eine Punktekarte verdeckt auf den eigenen Nachziehstapel legen müssen.",
         "name": "Bürokrat"
     },
@@ -489,7 +489,7 @@
         "name": "Schreinerin"
     },
     "Cartographer": {
-        "description": "+1 Karte<br>+1 Aktion<br><br>Sieh die obersten 4 Karten deines Nachziehstapels an. Lege beliebig viele davon ab, dann lege den Rest in beliebiger Reihenfolge zurück.",
+        "description": "+1 Karte<br>+1 Aktion<n>Sieh die obersten 4 Karten deines Nachziehstapels an. Lege beliebig viele davon ab, dann lege den Rest in beliebiger Reihenfolge zurück.",
         "extra": "Schau dir die obersten 4 Karten deines Nachziehstapels an. Lege beliebig viele davon ab. Die restlichen legst du in beliebiger Reihenfolge zurück auf deinen Nachziehstapel.",
         "name": "Kartograph"
     },
@@ -519,7 +519,7 @@
         "name": "Kathedrale"
     },
     "Cauldron": {
-        "description": "2 <*COIN*><br><br>+1 Kauf<br><br>Wenn du in diesem Zug zum dritten Mal eine Aktionskarte nimmst, nimmt jeder Mitspieler einen Fluch.",
+        "description": "2 <*COIN*><n>+1 Kauf<n>Wenn du in diesem Zug zum dritten Mal eine Aktionskarte nimmst, nimmt jeder Mitspieler einen Fluch.",
         "extra": "Der Effekt, dass jeder Mitspieler einen FLUCH nehmen muss, liegt in der Zukunft, muss aber nicht eintreten. Wenn du in einem Zug, bevor du den HEXENKESSEL spielst, schon drei Aktionskarten genommen hast, nehmen die Mitspieler:innen keinen FLUCH. Es ist egal, wie viele Nicht-Aktionskarten du nimmst, oder wie viele Aktionskarten du nach dem Spielen des HEXENKESSELS noch nimmst, einzig relevant ist die Gesamtanzahl deiner genommenen Aktionskarten im aktuellen Zug. Geschieht das Nehmen deiner 3. Aktionskarte dieses Zuges, nachdem du einen HEXENKESSEL gespielt hast, nehmen alle Mitspieler:innen einen FLUCH. Dies ist kumulativ, d.h. wenn du mehrere HEXENKESSEL spielst, nehmen alle Mitspieler:innen pro HEXENKESSEL einen FLUCH. Der HEXENKESSEL ist eine Geldkarte, d.h. du spielst ihn regulär in deiner Kaufphase. Da er aber auch eine Angriffskarte ist, dürfen Reaktionskarten wie der WACHHUND und der BURGGRABEN genutzt werden.",
         "name": "Hexenkessel"
     },
@@ -539,7 +539,7 @@
         "name": "Keller"
     },
     "Cemetery": {
-        "description": "2 <*VP*><line>Wenn du diese Karte nimmst, entsorge bis zu 4 Handkarten.<br><br><i>Erbstück: Zauberspiegel</i>",
+        "description": "2 <*VP*><line>Wenn du diese Karte nimmst, entsorge bis zu 4 Handkarten.<n><i>Erbstück: Zauberspiegel</i>",
         "extra": "In der Spielvorbereitung erhält jeder Spieler ein ERBSTÜCK ZAUBERSPIEGEL und dafür ein KUPFER weniger. Wenn du einen FRIEDHOF nimmst, entsorge 0 bis 4 Karten aus deiner Hand.",
         "name": "Friedhof"
     },
@@ -569,7 +569,7 @@
         "name": "Wechselbalg"
     },
     "Chapel": {
-        "description": "Entsorge bis zu 4 deiner Handkarten.",
+        "description": "Entsorge bis zu 4 Karten aus deiner Hand.",
         "extra": "Die ausgespielte KAPELLE selbst darf nicht entsorgt werden, da sie sich nicht mehr auf der Hand befindet. Weitere KAPELLEN auf der Hand dürfen entsorgt werden.",
         "name": "Kapelle"
     },
@@ -724,8 +724,8 @@
         "name": "Korsarenschiff"
     },
     "Council Room": {
-        "description": "+4 Karten<br>+1 Kauf<br>Jeder Mitspieler zieht eine Karte.",
-        "extra": "Die Mitspieler müssen eine Karte nachziehen, auch wenn sie nicht wollen.",
+        "description": "+4 Karten<br>+1 Kauf<n>Jeder Mitspieler zieht eine Karte.",
+        "extra": "Jeder Mitspieler muss eine Karte von seinem Nachziehstapel auf die Hand nehmen.",
         "name": "Ratsversammlung"
     },
     "Count": {
@@ -789,7 +789,7 @@
         "name": "Fruchtwechsel"
     },
     "Crossroads": {
-        "description": "Decke deine Handkarten auf:<br>+1 Karte pro aufgedeckter Punktekarte.<br><br>Ist dies das erste Mal in diesem Zug, dass du eine Wegkreuzung gespielt hast: +3 Aktionen",
+        "description": "Decke deine Handkarten auf:<br>+1 Karte pro aufgedeckter Punktekarte.<n>Ist dies das erste Mal in diesem Zug, dass du eine Wegkreuzung gespielt hast: +3 Aktionen",
         "extra": "Decke deine Handkarten auf. Für jede Punktekarte (auch ggf. kombinierte) erhältst du +1 Karte. Wenn du die WEGKREUZUNG zum ersten Mal in diesem Zug spielst, erhältst du +3 Aktionen. Für jede weitere ausgespielte WEGKREUZUNG in diesem Zug erhältst du keine weiteren Aktionen.",
         "name": "Wegkreuzung"
     },
@@ -824,12 +824,12 @@
         "name": "Fluch"
     },
     "Cursed Gold": {
-        "description": "3 <*COIN*><br><br>Wenn du diese Karte ausspielst, nimm einen Fluch.",
+        "description": "3 <*COIN*><n>Wenn du diese Karte ausspielst, nimm einen Fluch.",
         "extra": "Dieses ERBSTÜCK wird nur verwendet, wenn die Königreichkarte PUKA verwendet wird.",
         "name": "Verfluchtes Gold"
     },
     "Cursed Village": {
-        "description": "+2 Aktionen<br>Ziehe, bis du 6 Karten auf der Hand hast.<line>Wenn du diese Karte nimmst, empfange eine Plage.",
+        "description": "+2 Aktionen<n>Ziehe, bis du 6 Karten auf der Hand hast.<line>Wenn du diese Karte nimmst, empfange eine Plage.",
         "extra": " Wenn du bereits 6 oder mehr Handkarten hast, ziehe keine Karten. Wenn du das VERFLUCHTE DORF nimmst, empfängst du eine Plage; da dies oft in deiner Kaufphase der Fall ist, haben einige der Plagen keine Auswirkung auf dich.",
         "name": "Verfluchtes Dorf"
     },
@@ -879,7 +879,7 @@
         "name": "Landsitz"
     },
     "Den of Sin": {
-        "description": "Zu Beginn deines nächsten Zuges:<n>+2 Karten.<line>Diese Karte wird auf die Hand genommen (anstatt auf den Ablagestapel).",
+        "description": "Zu Beginn deines nächsten Zuges:<br>+2 Karten.<line>Diese Karte wird auf die Hand genommen (anstatt auf den Ablagestapel).",
         "extra": "Diese Karte ist eine Nachtkarte und kann nur in der Nachtphase ausgespielt werden. Wenn du diese Karte nimmst, nimm sie direkt auf die Hand, anstatt sie auf den Ablagestapel zu legen. Da die Nachtphase nach der Kaufphase kommt, kannst du diese Karte in dem Zug ausspielen, in der du sie gekauft oder auf andere Weise vorher im Zug genommen hast.",
         "name": "Sündenpfuhl"
     },
@@ -959,8 +959,8 @@
         "name": "Dublonen"
     },
     "Druid": {
-        "description": "+1 Kauf<br>Empfange eine der zur Seite gelegten Gaben (lasse sie dort liegen).<line>Spielvorbereitung: Lege die obersten 3 Gaben aufgedeckt zur Seite.",
-        "extra": "In der Spielvorbereitung werden die obersten 3 Gaben aufgedeckt neben dem Druidinnen-Stapel zur Seite gelegt. Diese 3 Gaben werden in diesem Spiel ausschließlich für die DRUIDIN verwendet. Verwendet ihr weitere SEGEN-Karten im Spiel, besteht der entsprechende Gaben-Stapel aus den restlichen neun Gaben. Wenn du die DRUIDIN ausspielst, wähle eine der drei zur Seite gelegten Gaben, empfange sofort die entsprechende Gabe, lasse die Gabe aber zur Seite gelegt (auch wenn die Gabe eigentlich sagt, du sollst sie bis zu deiner Aufräumphase aufbewahren).",
+        "description": "+1 Kauf<n>Empfange eine der zur Seite gelegten Gaben (lasse sie dort liegen).<line>Spielvorbereitung: Lege die obersten 3 Gaben aufgedeckt zur Seite.",
+        "extra": "In der Spielvorbereitung werden die obersten 3 Gaben aufgedeckt neben dem Druidinnen-Stapel zur Seite gelegt. Diese 3 Gaben werden in diesem Spiel ausschließlich für die DRUIDIN verwendet. Verwendet ihr weitere SEGEN-Karten im Spiel, besteht der entsprechende Gaben-Stapel aus den restlichen neun Gaben.<br>Wenn du die DRUIDIN ausspielst, wähle eine der drei zur Seite gelegten Gaben, empfange sofort die entsprechende Gabe, lasse die Gabe aber zur Seite gelegt (auch wenn die Gabe eigentlich sagt, du sollst sie bis zu deiner Aufräumphase aufbewahren).",
         "name": "Druidin"
     },
     "Ducat": {
@@ -1004,7 +1004,7 @@
         "name": "Embargo"
     },
     "Embassy": {
-        "description": "+5 Karten<br><br>Lege 3 deiner Handkarten ab.<line>Wenn du diese Karte nimmst, nimmt jeder Mitspieler ein Silber.",
+        "description": "+5 Karten<n>Lege 3 deiner Handkarten ab.<line>Wenn du diese Karte nimmst, nimmt jeder Mitspieler ein Silber.",
         "extra": "Wenn du diese Karte spielst, ziehst du zuerst 5 Karten. Lege danach 3 Handkarten ab. Du kannst auch Karten ablegen, die du gerade gezogen hast.<br>Wenn du diese Karte nimmst, nimmt sich jeder Mitspieler, beginnend bei deinem linken Nachbarn, ein SILBER vom Vorrat. Ist nicht genug SILBER im Vorrat, wird nur das vorhandene in Spielerreihenfolge verteilt.",
         "name": "Botschaft"
     },
@@ -1274,12 +1274,12 @@
         "name": "Gefolge"
     },
     "Fool": {
-        "description": "Wenn du nicht Im Wald verirrt hast, erhalte es, erhalte 3 Gaben und empfange sie in beliebiger Reihenfolge.<br><br><i>Erbstück: Glückstaler</i>",
+        "description": "Wenn du nicht Im Wald verirrt hast, erhalte es, erhalte 3 Gaben und empfange sie in beliebiger Reihenfolge.<n><i>Erbstück: Glückstaler</i>",
         "extra": "In der Spielvorbereitung erhält jeder Spieler ein ERBSTÜCK GLÜCKSTALER und dafür ein KUPFER weniger. Wenn du bereits den Zustand IM WALD VERIRRT vor dir liegen hast, passiert nichts. Wenn du IM WALD VERIRRT nicht hast, erhalte es (wenn es gerade bei einem Spieler liegt, gibt er es dir), lege es vor dir ab und decke dann die obersten 3 Gaben des Gaben-Stapels auf. Empfange die Gaben in einer von dir festgelegten Reihenfolge (diese musst du nicht zu Beginn festlegen - du kannst eine Gabe empfangen und dann die nächste wählen usw.) und lege sie direkt nach Empfang ab bzw. bewahre sie bis zu deiner Aufräumphase auf, wenn eine Gabe dies erfordert. Der Zustand bleibt vor dir liegen, bis ein anderer Spieler ihn mit Hilfe des NARREN erhält.",
         "name": "Narr"
     },
     "Fool - Lucky Coin": {
-        "description": "<left><u>Narr</u>:</left><center>Wenn du nicht Im Wald verirrt hast, erhalte es, erhalte 3 Gaben und empfange sie in beliebiger Reihenfolge.</center><left><i>Erbstück: Glückstaler</i></left><left><u>Glückstaler</u>:</left><center>1 <*COIN*></center><n><n>Wenn du diese Karte ausspielst, nimm ein Silber.",
+        "description": "<left><u>Narr</u>:</left><center>Wenn du nicht Im Wald verirrt hast, erhalte es, erhalte 3 Gaben und empfange sie in beliebiger Reihenfolge.</center><left><i>Erbstück: Glückstaler</i></left><left><u>Glückstaler</u>:</left><center>1 <*COIN*></center><n>Wenn du diese Karte ausspielst, nimm ein Silber.",
         "extra": "<u>Narr</u>: In der Spielvorbereitung erhält jeder Spieler ein ERBSTÜCK GLÜCKSTALER und dafür ein KUPFER weniger. Wenn du bereits den Zustand IM WALD VERIRRT vor dir liegen hast, passiert nichts. Wenn du IM WALD VERIRRT nicht hast, erhalte es (wenn es gerade bei einem Spieler liegt, gibt er es dir), lege es vor dir ab und decke dann die obersten 3 Gaben des Gaben- Stapels auf. Empfange die Gaben in einer von dir festgelegten Reihenfolge (diese musst du nicht zu Beginn festlegen - du kannst eine Gabe empfangen und dann die nächste wählen usw.) und lege sie direkt nach Empfang ab bzw. bewahre sie bis zu deiner Aufräumphase auf, wenn eine Gabe dies erfordert. Der Zustand bleibt vor dir liegen, bis ein anderer Spieler ihn mit Hilfe des NARREN erhält.\n<u>Glückstaler</u>: Dieses ERBSTÜCK wird nur verwendet, wenn die Königreichkarte NARR verwendet wird.",
         "name": "Narr / Glückstaler"
     },
@@ -1374,7 +1374,7 @@
         "name": "Taschendiebe"
     },
     "Gardens": {
-        "description": "Wert 1 <VP> pro 10 Karten (abgerundet) im eigenen Kartensatz.",
+        "description": "Wert 1 <VP><br>für je 10 Karten (abgerundet) im eigenen Kartensatz.",
         "extra": "Diese Karte ist die einzige Punktekarte unter den Königreichkarten. Sie hat bis zum Ende des Spiels keine Funktion. Bei der Wertung des Spiels erhält der Spieler, der diese Karte in seinem Kartensatz (Nachziehstapel, Handkarten und Ablagestapel) hat, für jeweils 10 Karten einen Siegpunkt. Es wird immer abgerundet, d.h. 39 Karten ergeben 3 Siegpunkte, ebenso wie 31 Karten 3 Siegpunkte ergeben. Wer mehrere GÄRTEN besitzt, erhält für jeden GARTEN die entsprechende Anzahl an Siegpunkten.",
         "name": "Gärten"
     },
@@ -1394,7 +1394,7 @@
         "name": "Ausrüstung"
     },
     "Ghost": {
-        "description": "Decke Karten von deinem Nachziehstapel auf, bis du eine Aktionskarte aufdeckst. Lege die restlichen Karten ab und die Aktionskarte zur Seite. Spiele sie zu Beginn deines nächsten Zuges zweimal aus.<br><br><i>(Diese Karte gehört nicht zum Vorrat.)</i>",
+        "description": "Decke Karten von deinem Nachziehstapel auf, bis du eine Aktionskarte aufdeckst. Lege die restlichen Karten ab und die Aktionskarte zur Seite. Spiele sie zu Beginn deines nächsten Zuges zweimal aus.<n><i>(Diese Karte gehört nicht zum Vorrat.)</i>",
         "extra": "Diese ERSCHEINUNG wird nur verwendet, wenn eine der Königreichkarten EXORZISTIN und/oder FRIEDHOF (➛ ERBSTÜCK ZAUBERSPIEGEL) verwendet wird. Diese Karte kann nicht gekauft werden - sie kann nur durch die Anweisung auf der Königreichkarte EXORZISTIN oder dem ERBSTÜCK ZAUBERSPIEGEL genommen werden. Diese Karte ist eine Nachtkarte und kann nur in der Nachtphase ausgespielt werden. Wenn dein Nachziehstapel aufgebraucht ist, bevor du eine Aktionskarte aufdeckst, lege die bereits aufgedeckten Karten zur Seite, mische deinen Ablagestapel und lege ihn als neuen Nachziehstapel bereit. Wenn du trotzdem keine Aktionskarte findest, lege alle aufgedeckten Karten ab und es passiert nichts weiter. Lege in diesem Fall den GEIST am Ende des Zuges ab (normalerweise erst in der Aufräumphase des nächsten Zuges). Wenn du eine Aktionskarte findest, musst du sie zusammen mit diesem GEIST zur Seite legen und zu Beginn deines nächsten Zuges zweimal ausspielen - dies ist nicht optional. Ist die zur Seite gelegte Aktionskarte zusätzlich eine Dauerkarte, bleibt auch der GEIST solange im Spiel, bis die Dauerkarte abgelegt wird. Solltest du zu Beginn deines Zuges mehrere Dauerkarten mit 'Zu Beginn des Zuges'-Anweisungen im Spiel haben, entscheidest du, in welcher Reihenfolge du sie abhandelst. Sobald du die Aktionskarte abwickelst, musst du sie hintereinander zweimal ausspielen - du darfst keine andere Anweisung dazwischen abhandeln. Spiele die Aktionskarte aus, führe ihre Anweisungen aus und spiele sie ein zweites Mal aus. Dies verbraucht keine freien oder zusätzlich durch + x Aktionen erhaltenen Aktionen. Sollte sich die Aktionskarte selbst entsorgen, führe ihre Anweisungen trotzdem ein zweites Mal aus, auch wenn sie nicht mehr im Spiel ist.",
         "name": "Geist"
     },
@@ -1424,7 +1424,7 @@
         "name": "Gladiator / Reichtum"
     },
     "Goat": {
-        "description": "1 <*COIN*><br><br>Wenn du diese Karte ausspielst, darfst du eine Handkarte entsorgen.",
+        "description": "1 <*COIN*><n>Wenn du diese Karte ausspielst, darfst du eine Handkarte entsorgen.",
         "extra": "Dieses ERBSTÜCK wird nur verwendet, wenn die Königreichkarte FEE verwendet wird. Das Entsorgen einer Handkarte ist optional.",
         "name": "Ziege"
     },
@@ -1503,7 +1503,7 @@
     },
     "Guard Dog": {
         "description": "+2 Karten<br>Wenn du 5 oder weniger Handkarten hast: +2 Karten.<line>Wenn ein Mitspieler eine Angriffskarte spielt, darfst du zuerst diese Karte aus deiner Hand spielen.",
-        "extra": "Wenn du diese Karte ausspielst, ziehst du 2 Karten und zählst dann die Karten auf deiner Hand. Sind das 5 oder weniger, ziehst du 2 weitere Karten. Wenn ein:e Mitspieler:in eine Angriffskarte spielt, darfst du diese Karte spielen, bevor der Angriff ausgeführt wird. Dann wird der Angriff ausgeführt (außer du verhinderst dies auf andere Weise). Wenn du diese Karte als Reaktion nutzt, spielst du sie, das heißt sie kommt ins Spiel und du folgst ihren Anweisungen. Wenn du sie während des Zuges eines Mitspielers/einer Mitspielerin spielst, legst du sie während jener Aufräumphase ab.",
+        "extra": "Wenn du diese Karte spielst, ziehst du 2 Karten und zählst dann die Karten auf deiner Hand. Sind das 5 oder weniger, ziehst du 2 weitere Karten. Wenn ein:e Mitspieler:in eine Angriffskarte spielt, darfst du diese Karte spielen, bevor der Angriff ausgeführt wird. Dann wird der Angriff ausgeführt (außer du verhinderst dies auf andere Weise). Wenn du diese Karte als Reaktion nutzt, spielst du sie, das heißt sie kommt ins Spiel und du folgst ihren Anweisungen. Wenn du sie während des Zuges eines Mitspielers/einer Mitspielerin spielst, legst du sie während jener Aufräumphase ab.",
         "name": "Wachhund"
     },
     "Guardian": {
@@ -1527,7 +1527,7 @@
         "name": "Gildemeisterin"
     },
     "Haggler": {
-        "description": "+2 Coin<br><br>Wenn du in diesem Zug eine von dir gekaufte Karte nimmst, nimm eine billigere Nicht-Punktekarte.",
+        "description": "+2 Coin<n>Wenn du in diesem Zug eine von dir gekaufte Karte nimmst, nimm eine billigere Nicht-Punktekarte.",
         "extra": "Für den Rest des Zuges musst du, immer wenn du eine von dir gekaufte Karte nimmst, eine Karte nehmen, die weniger kostet als die genommene Karte und die keine Punktekarte ist. Zum Beispiel kannst du eine PROVINZ kaufen, die PROVINZ nehmen und dafür dann mit dem FEILSCHER ein GOLD nehmen. Das Nehmen ist Pflicht. Die genommene Karte kommt aus den Vorrat auf deinen Ablagestapel. Der FEILSCHER gibt dir nur eine weitere Karte, wenn du eine von dir gekaufte Karte nimmst, nicht wenn du auf eine andere Weise eine Karte nimmst (etwa mit dem FEILSCHER selbst). Gibt es keine billigere Karte im Vorrat (zum Beispiel wenn du KUPFER kaufst), dann nimmst du keine Karte. Die Fähigkeit ist kumulativ; wenn du einen FEILSCHER spielst und dann mit einem THRONSAAL einen weiteren FEILSCHER, dann nimmst du für jede gekaufte Karte drei Karten.",
         "name": "Feilscher"
     },
@@ -1542,7 +1542,7 @@
         "name": "Hammer"
     },
     "Harbinger": {
-        "description": "+1 Karte<br>+1 Aktion<n>Sieh deinen Ablagestapel durch.<n>Du darfst eine Karte daraus auf deinen Nachziehstapel legen.",
+        "description": "+1 Karte<br>+1 Aktion<n>Sieh deinen Ablagestapel durch. Du darfst eine Karte daraus auf deinen Nachziehstapel legen.",
         "extra": "Du ziehst 1 Karte und erhältst +1 Aktion.<n> Schau dir deinen Ablagestapel an.<n>Du darfst eine Karte daraus auswählen und oben auf deinen Nachziehstapel legen. Die restlichen Karten (oder alle) legst du in beliebiger Reihenfolge zurück auf den Ablagestapel.<n>Ist dein Ablagestapel leer, passiert nichts.",
         "name": "Vorbotin"
     },
@@ -1616,7 +1616,7 @@
         "name": "Versteck"
     },
     "Highway": {
-        "description": "+1 Karte<br>+1 Aktion<br><br>In diesem Zug kosten Karte 1 Coin weniger",
+        "description": "+1 Karte<br>+1 Aktion<n>In diesem Zug kosten Karten 1 Coin weniger",
         "extra": "Wenn diese Karte gespielt wurde, werden die Kosten aller Karten (d.h. Handkarten, Karten aus den Nachzieh- und Ablagestapeln aller Spieler, Karten im Vorrat, evtl. beiseite gelegte Karten usw.) um 1 Coin reduziert, niemals jedoch auf weniger als 0 Coin. Der Effekt ist kumulativ, d.h. sind z.B. 2 FERNSTRASSEN im Spiel, reduzieren sich die Kosten der Karten um 2 Coin. Wenn du mit einem THRONSAAL (aus dem Basisspiel) die gleiche FERNSTRASSE zweimal spielst, reduzieren sich die Kosten aller Karten auch um insgesamt 2 Coin.",
         "name": "Fernstraße"
     },
@@ -1701,7 +1701,7 @@
         "name": "Treibjagd"
     },
     "Idol": {
-        "description": "2 <*COIN*><br>Wenn du diese Karte ausspielst und du eine ungerade Anzahl Götzen im Spiel hast, empfange eine Gabe; wenn du eine gerade Anzahl Götzen im Spiel hast, nimmt jeder Mitspieler einen Fluch.",
+        "description": "2 <*COIN*><n>Wenn du diese Karte ausspielst und du eine ungerade Anzahl Götzen im Spiel hast, empfange eine Gabe; wenn du eine gerade Anzahl Götzen im Spiel hast, nimmt jeder Mitspieler einen Fluch.",
         "extra": "Wichtig ist, wie viele GÖTZEN du in diesem Moment im Spiel hast, nicht wie viele du in diesem Zug gespielt hat (es gibt Karten, z.B. FALSCHGELD aus Dark Ages, durch die diese Zahl unterschiedlich sein kann).",
         "name": "Götze"
     },
@@ -1711,7 +1711,7 @@
         "name": "Blutzoll"
     },
     "Imp": {
-        "description": "+2 Karten<br>Du darfst eine Aktionskarte aus der Hand ausspielen, von der du keine gleiche im Spiel hast.<br><br><i>(Diese Karte gehört nicht zum Vorrat.)</i>",
+        "description": "+2 Karten<n>Du darfst eine Aktionskarte aus der Hand ausspielen, von der du keine gleiche im Spiel hast.<n><i>(Diese Karte gehört nicht zum Vorrat.)</i>",
         "extra": "Diese ERSCHEINUNG wird nur verwendet, wenn mindestens eine der Königreichkarten EXORZISTIN, TEUFELSWERKSTATT und/oder FOLTERKNECHT verwendet wird. Diese Karte kann nicht gekauft werden - sie kann nur durch eine Anweisung auf den Königreichkarten EXORZISTIN, TEUFELSWERKSTATT oder FOLTERKNECHT genommen werden. Du darfst eine Aktionskarte aus deiner Hand ausspielen, von der du gerade keine gleiche im Spiel hast. Du kannst eine Karte ausspielen, die du in diesem Zug gespielt, aber bereits entsorgt hast. Dauerkarten aus vergangenen Zügen befinden sich im Spiel und dürfen entsprechend nicht ausgespielt werden. Nicht ausgespielt werden darf ein weiteres TEUFELCHEN, da ein solches sich bereits im Spiel befindet.",
         "name": "Teufelchen"
     },
@@ -1746,7 +1746,7 @@
         "name": "Geerbt"
     },
     "Inn": {
-        "description": "+2 Karten<br>+2 Aktionen<br>Lege 2 Karten ab.<line>Wenn du diese Karte nimmst, decke beliebig viele Aktionskarten von deinem Ablagestapel auf und mische sie in deinen Nachziehstapel",
+        "description": "+2 Karten<br>+2 Aktionen<n>Lege 2 Karten ab.<line>Wenn du diese Karte nimmst, decke beliebig viele Aktionskarten von deinem Ablagestapel auf und mische sie in deinen Nachziehstapel",
         "extra": "Wenn du diese Karte kaufst oder auf andere Art und Weise nimmst, darfst du deinen Ablagestapel anschauen. Decke dann beliebig viele Aktionskarten aus deinem Ablagestapel auf (auch diese) und mische alle aufgedeckten Karten in deinen Nachziehstapel. Sollte dein Nachziehstapel gerade leer sein, wenn du den Ablagestapel durchsiehst, werden die ausgewählten Aktionskarten zu den einzigen Karten deines Nachziehstapels.",
         "name": "Gasthaus"
     },
@@ -1941,8 +1941,8 @@
         "name": "Kobold"
     },
     "Library": {
-        "description": "Ziehe solange Karten nach, bis du sieben Karten auf der Hand hast. Aktionskarten kannst du zur Seite legen, sobald du sie ziehst. Die zur Seite gelegten Karten werden am Ende der Aktion abgelegt.",
-        "extra": "Aktionskarten darfst du zur Seite legen, sobald du sie ziehst, musst dies aber nicht tun. Hast du bereits 7 oder mehr Karten auf der Hand, wenn du die BIBLIOTHEK ausspielst, ziehst du keine Karten nach. Wenn dein Nachziehstapel während des Ziehens aufgebraucht ist, mischst du den Ablagestapel, mischst aber die zur Seite gelegten Aktionskarten nicht mit ein. Diese werden erst auf den Ablagestapel gelegt, sobald du 7 Karten auf der Hand hast. Sollten die Karten nicht reichen, ziehst du nur so viele Karten wie möglich.",
+        "description": "Zieh, bis du 7 Karten auf der Hand hast; gezogene Aktionskarten darfst du dabei zur Seite legen und nach dem Ziehen ablegen.",
+        "extra": "Aktionskarten darfst du zur Seite legen, sobald du sie ziehst, musst dies aber nicht tun. Hast du bereits 7 oder mehr Karten auf der Hand, wenn du die BIBLIOTHEK ausspielst, ziehst du keine Karten nach. Wenn dein Nachziehstapel während des Ziehens aufgebraucht ist, mischst du den Ablagestapel, mischst aber die zur Seite gelegten Aktionskarten nicht mit ein. Diese werden erst auf den Ablagestapel gelegt, sobald du das Ziehen beendet. Sollten die Karten nicht reichen, ziehst du nur so viele Karten wie möglich.",
         "name": "Bibliothek"
     },
     "Lich": {
@@ -2011,7 +2011,7 @@
         "name": "Im Wald verirrt"
     },
     "Lucky Coin": {
-        "description": "1 <*COIN*><br><br>Wenn du diese Karte ausspielst, nimm ein Silber.",
+        "description": "1 <*COIN*><n>Wenn du diese Karte ausspielst, nimm ein Silber.",
         "extra": "Dieses ERBSTÜCK wird nur verwendet, wenn die Königreichkarte NARR verwendet wird.",
         "name": "Glückstaler"
     },
@@ -2031,7 +2031,7 @@
         "name": "Mahlstrom"
     },
     "Magic Lamp": {
-        "description": "1 <*COIN*><br><br>Wenn du diese Karte ausspielst und du mindestens 6 verschiedene Karten genau einmal im Spiel hast, entsorge diese Karte. Wenn du das tust: Nimm 3 Wünsche vom Wunsch-Stapel.",
+        "description": "1 <*COIN*><n>Wenn du diese Karte ausspielst und du mindestens 6 verschiedene Karten genau einmal im Spiel hast, entsorge diese Karte. Wenn du das tust: Nimm 3 Wünsche vom Wunsch-Stapel.",
         "extra": "Dieses ERBSTÜCK wird nur verwendet, wenn die Königreichkarte GEHEIME HÖHLE verwendet wird. Die ausgespielte WUNDERLAMPE selbst zählt als eine der 6 Karten, wenn du von ihr genau 1 Karte im Spiel hast. Auch wenn du die WUNDERLAMPE entsorgst, erhältst du das 1 Coin für diesen Zug.",
         "name": "Wunderlampe"
     },
@@ -2071,7 +2071,7 @@
         "name": "Grenzregion"
     },
     "Margrave": {
-        "description": "+3 Karten<br>+1 Kauf<br><br>Jeder Mitspieler zieht eine Karte und legt dann seine Handkarten bis auf 3 ab.",
+        "description": "+3 Karten<br>+1 Kauf<n>Jeder Mitspieler zieht eine Karte und legt dann seine Handkarten bis auf 3 ab.",
         "extra": "Jede:r Mitspieler:in, beginnend mit deinem linken Nachbarn/deiner linken Nachbarin, ziehen eine Karte von ihrem Nachziehstapel und legen dann so lange Karten ab, bis jeder/jede maximal 3 Karten auf seiner/ihrer Hand hat. Hast du, auch nachdem du 1 Karte gezogen hast, 3 Karten oder weniger auf deiner Hand, musst du keine Karte ablegen.",
         "name": "Markgraf"
     },
@@ -2126,7 +2126,7 @@
         "name": "Söldner"
     },
     "Merchant": {
-        "description": "+1 Karte<br>+1 Aktion<n>Spielst du in diesem Zug das erste Mal ein Silber aus: +1 coin",
+        "description": "+1 Karte<br>+1 Aktion<n>Spielst du in diesem Zug das erste Mal ein Silber aus:<br>+1 coin",
         "extra": "Du ziehst 1 Karte und erhältst +1 Aktion.<n>Wenn du in diesem Zug vor dem Ausspielen dieser Händlerin noch kein Silber ausgespielt hast, erhältst du für das erste danach ausgespielte Silber +1 coin.<n>Für jedes weitere ausgespielte Silber erhältst du keinen zusätzlichen Bonus.<n>Hast du mehrere Händlerinnen ausgespielt, erhältst du pro Händlerin +1 coin.",
         "name": "Händlerin"
     },
@@ -2151,7 +2151,7 @@
         "name": "Kurier"
     },
     "Militia": {
-        "description": "+2 Coin<br>Jeder Mitspieler legt Karten ab, bis er nur noch drei Karten auf der Hand hat.",
+        "description": "+2 Coin<n>Jeder Mitspieler muss Karten ablegen, bis er 3 Karten auf der Hand hat.",
         "extra": "Deine Mitspieler müssen Karten aus ihrer Hand ablegen, bis sie nur noch 3 Karten auf der Hand haben. Spieler, die zum Zeitpunkt des Angriffs bereits 3 oder weniger Karten auf der Hand haben, müssen keine weiteren Karten ablegen.",
         "name": "Miliz"
     },
@@ -2166,8 +2166,8 @@
         "name": "Müller"
     },
     "Mine": {
-        "description": "Entsorge eine Geldkarte aus deiner Hand. Nimm dir eine Geldkarte, die bis zu drei mehr kostet. Nimm diese Geldkarte sofort auf die Hand.",
-        "extra": "Normalerweise entsorgst du ein KUPFER und nimmst dir dafür ein SILBER, oder du entsorgst ein SILBER und nimmst dir ein GOLD. Du kannst dir aber auch eine gleichwertige oder billigere Karte nehmen. Die neue Karte nimmst du sofort auf die Hand und darfst sie noch während deines Zuges einsetzen. Wer keine Geldkarte zum Entsorgen hat, erhält keine neue Karte.",
+        "description": "Du darfst eine Geldkarte aus der Hand entsorgen. Nimm eine Geldkarte auf die Hand, die bis zu 3 Coin mehr kostet.",
+        "extra": "Normalerweise entsorgst du ein KUPFER und nimmst dir dafür ein SILBER, oder du entsorgst ein SILBER und nimmst dir ein GOLD. Du kannst dir aber auch eine gleichwertige oder billigere Karte nehmen. Die neue Karte nimmst du sofort auf die Hand und darfst sie noch während deines Zuges einsetzen. Wer keine Geldkarte zum Entsorgen hat oder keine entsorgen will, darf keine Geldkarte nehmen.",
         "name": "Mine"
     },
     "Mining Road": {
@@ -2182,7 +2182,7 @@
     },
     "Minion": {
         "description": "+1 Aktion<br>Wähle eins: +2 Coin; Oder lege alle deine Handkarten ab: +4 Karten. Jeder Mitspieler, der mindestens 5 Karten auf der Hand hat, muss alle seine Handkarten ablegen und 4 Karten nachziehen.",
-        "extra": "Zunächst entscheidest du dich für eine der beiden Anweisungen. Entweder erhältst du +2 Coins virtuelles Geld oder du wählst die zweite Anweisung für den Angriff. In diesem Fall sind nur Spieler mit 5 oder mehr Karten auf der Hand betroffen. Wehrt ein Spieler den Angriff mit einem Burggraben ab, darf er weder Karten nachziehen noch muss er Karten ablegen. Ein Spieler kann den Angriff mit der Geheimkammer abwehren, auch wenn er weniger als 5 Karten auf der Hand hat. Anschließend hast du +1 Aktion, unabhängig davon, welche der beiden Anweisungen du gewählt hast.",
+        "extra": "Zunächst entscheidest du dich für eine der beiden Anweisungen. Entweder erhältst du +2 Coins virtuelles Geld oder du wählst die zweite Anweisung für den Angriff. In diesem Fall sind nur Spieler mit 5 oder mehr Karten auf der Hand betroffen. Wehrt ein Spieler den Angriff mit einem BURGGRABEN ab, darf er weder Karten nachziehen noch muss er Karten ablegen. Ein Spieler kann den Angriff mit der Geheimkammer abwehren, auch wenn er weniger als 5 Karten auf der Hand hat. Anschließend hast du +1 Aktion, unabhängig davon, welche der beiden Anweisungen du gewählt hast.",
         "name": "Lakai"
     },
     "Mint": {
@@ -2216,8 +2216,8 @@
         "name": "Mission"
     },
     "Moat": {
-        "description": "+2 Karten<br>Wenn ein Mitspieler eine Angriffskarte ausspielt, kannst du diese Karte aus deiner Hand vorzeigen. Der Angriff hat dann keine Wirkung auf dich.",
-        "extra": "Spielt ein anderer Spieler eine Angriffskarte (mit der Aufschrift AKTION - ANGRIFF), kannst du die Karte BURGGRABEN vorzeigen, falls du sie in diesem Moment auf der Hand hast. In diesem Fall bist du von den Auswirkungen des Angriffs nicht betroffen, d.h. du musst bei der HEXE keine Fluchkarte nehmen usw. Haben mehrere Spieler einen BURGGRABEN auf der Hand, dürfen diese auch eingesetzt und vorgezeigt werden. Danach nehmen die Spieler ihre Karte zurück auf die Hand. Der Spieler, der den Angriff gespielt hat, darf unabhängig davon, ob ein oder mehrere BURGGRÄBEN gespielt werden, die weiteren Anweisungen seiner Aktionskarte ausführen. Der BURGGRABEN darf auch in der eigenen Aktionsphase gespielt werden - dann ziehst du 2 Karten nach.",
+        "description": "+2 Karten<line>Wenn ein Mitspieler eine Angriffskarte ausspielt, darfst du zuerst diese Karte aus der Hand aufdecken. Du bist dann von ihr nicht betroffen.",
+        "extra": "Spielt ein anderer Spieler eine Angriffskarte (mit der Aufschrift AKTION - ANGRIFF), darfst du den BURGGRABEN aus deiner Hand vorzeigen, bevor der Spieler die Anweisung(en) der Angriffskarte ausführt. In diesem Fall bist du davon nicht betroffen, d. h. du musst bei der HEXE keine Fluchkarte nehmen usw. Haben mehrere Spieler einen BURGGRABEN auf der Hand, dürfen diese auch eingesetzt und vorgezeigt werden. Danach nehmen die Spieler ihre Karte zurück auf die Hand.<br>Der Spieler, der den Angriff gespielt hat, muss unabhängig davon, ob ein oder mehrere BURGGRÄBEN gezeigt wurden, die weiteren Anweisungen seiner Aktionskarte ausführen.<br>Der BURGGRABEN darf auch in der eigenen Aktionsphase gespielt werden – dann ziehst du 2 Karten nach.",
         "name": "Burggraben"
     },
     "Modify": {
@@ -2231,8 +2231,8 @@
         "name": "Kloster"
     },
     "Moneylender": {
-        "description": "Entsorge ein Kupfer aus deiner Hand. Wenn du das machst, +3 Coin.",
-        "extra": "Wenn du kein KUPFER zum Entsorgen auf der Hand hast, erhältst du kein zusätzliches Geld für die Kaufphase.",
+        "description": "Du darfst ein Kupfer aus der Hand entsorgen.<br>Wenn du das tust: +3 Coin",
+        "extra": "Wer kein Kupfer auf der Hand hat oder keines entsorgen will, erhält kein zusätzliches Geld für die Kaufphase.",
         "name": "Geldverleiher"
     },
     "Monkey": {
@@ -2551,7 +2551,7 @@
         "name": "Piratenschiff"
     },
     "Pixie": {
-        "description": "+1 Karte<br>+1 Aktion<br>Lege die oberste Gabe ab. Du darfst diese Karte entsorgen, um die abgelegte Gabe zweimal zu empfangen.<br><br><i>Erbstück: Ziege</i>",
+        "description": "+1 Karte<br>+1 Aktion<n>Lege die oberste Gabe ab. Du darfst diese Karte entsorgen, um die abgelegte Gabe zweimal zu empfangen.<n><i>Erbstück: Ziege</i>",
         "extra": "In der Spielvorbereitung erhält jeder Spieler ein ERBSTÜCK ZIEGE und dafür ein KUPFER weniger. Wenn du die FEE nicht entsorgst, erhältst du die Gabe gar nicht. Wenn du die abgelegte Gabe laut Anweisung bis zu deiner Aufräumphase behalten sollst, lege sie vor dir ab, merke dir, dass du sie zweimal empfängst und lege sie in deiner Aufräumphase ab.",
         "name": "Fee"
     },
@@ -2590,8 +2590,8 @@
         "name": "Diebesgut"
     },
     "Poacher": {
-        "description": "+1 Karte<br>+1 Aktion<br>+1 Geld<n>Lege pro leerem Vorratsstapel eine Handkarte ab.",
-        "extra": "Du ziehst 1 Karte, erhältst +1 Aktion und +1 Geld.<n>Dann schaust du, wie viele Vorratsstapel (Fluch-, Geld-, Punkte- und Aktionskarten, ggf. Ruinenkarten etc.) bereits leer sind.<n>Ist kein Stapel leer, musst du keine Handkarten ablegen.<n>Ist ein Stapel leer, legst du 1 Handkarte ab usw.<n>Wenn du nicht so viele Karten auf der Hand hast, wie Vorratsstapel leer sind, legst du so viele Karten ab, wie du kannst.",
+        "description": "+1 Karte<br>+1 Aktion<br>+1 Coin<n>Lege pro leerem Vorratsstapel eine Handkarte ab.",
+        "extra": "Du ziehst 1 Karte, erhältst +1 Aktion und +1 Coin. Dann schaust du, wie viele Vorratsstapel (Fluch-, Geld-, Punkte- und Aktionskarten, ggf. Ruinenkarten etc.) bereits leer sind.<n>Ist kein Stapel leer, musst du keine Handkarten ablegen.<br>Ist ein Stapel leer, legst du 1 Handkarte ab usw.<br>Wenn du nicht so viele Karten auf der Hand hast, wie Vorratsstapel leer sind, legst du so viele Karten ab, wie du kannst.",
         "name": "Wilddiebin"
     },
     "Poet": {
@@ -2600,7 +2600,7 @@
         "name": "Dichterin"
     },
     "Pooka": {
-        "description": "Du darfst eine Geldkarte aus deiner Hand, außer Verfluchtes Gold, entsorgen. Wenn du das tust: +4 Karten.<br><br><i>Erbstück: Verfluchtes Gold</i>",
+        "description": "Du darfst eine Geldkarte aus deiner Hand, außer Verfluchtes Gold, entsorgen.<br>Wenn du das tust: +4 Karten.<n><i>Erbstück: Verfluchtes Gold</i>",
         "extra": "In der Spielvorbereitung erhält jeder Spieler ein ERBSTÜCK VERFLUCHTES GOLD und dafür ein KUPFER weniger.",
         "name": "Puka"
     },
@@ -2635,7 +2635,7 @@
         "name": "Trank"
     },
     "Pouch": {
-        "description": "1 <*COIN*><br><br>+1 Kauf",
+        "description": "1 <*COIN*><n>+1 Kauf",
         "extra": "Dieses ERBSTÜCK wird nur verwendet, wenn die Königreichkarte FÄHRTENSUCHER verwendet wird.",
         "name": "Beutel"
     },
@@ -2723,7 +2723,7 @@
         "name": "Überfall"
     },
     "Raider": {
-        "description": "Jeder Mitspieler mit 5 oder mehr Handkarten legt eine Karte ab, von der du bereits eine gleiche im Spiel hast (oder zeigt vor, dass er das nicht kann).<br>Zu Beginn deines nächsten Zuges: +3 Coins.",
+        "description": "Jeder Mitspieler mit 5 oder mehr Handkarten legt eine Karte ab, von der du bereits eine gleiche im Spiel hast (oder zeigt vor, dass er das nicht kann).<n>Zu Beginn deines nächsten Zuges: +3 Coins.",
         "extra": "Diese Karte ist eine Nachtkarte und kann nur in der Nachtphase ausgespielt werden. Mitspieler können auf das Ausspielen dieser Angriffskarte mit einer entsprechenden Reaktionskarte reagieren. Hast du zum Beispiel 3 KUPFER, 1 SILBER und 1 PLÜNDERER im Spiel, müssen alle Mitspieler mit 5 oder mehr Handkarten ein KUPFER, ein SILBER oder einen PLÜNDERER (nach ihrer eigenen Wahl) ablegen oder ihre Kartenhand vorzeigen, wenn sie keine dieser Karten auf der Hand haben.",
         "name": "Plünderer"
     },
@@ -2778,7 +2778,7 @@
         "name": "Nachbau"
     },
     "Remodel": {
-        "description": "Entsorge eine Karte aus deiner Hand. Nimm dir eine Karte, die bis zu zwei mehr kostet als die entsorgte Karte.",
+        "description": "Entsorge eine Karte aus deiner Hand. Nimm eine Karte, die bis zu 2 Coin mehr kostet als die entsorgte Karte.",
         "extra": "Der ausgespielte UMBAU selbst darf nicht entsorgt werden, da er sich nicht mehr in deiner Hand befindet. Weitere UMBAU-Karten in deiner Hand dürfen entsorgt werden. Wenn du keine Karte zum Entsorgen auf der Hand hast, darfst du dir auch keine neue Karte nehmen. Die neue Karte, die du dir nimmst, darf maximal bis zu 2 Coins mehr als die entsorgte Karte kosten. Der Betrag darf weder durch weitere Geldkarten, Münzen oder zusätzliches Geld von anderen Aktionskarten erhöht werden. Die neue Karte kann die gleiche Karte sein wie die, die du entsorgt hast. Lege die neue Karte auf deinen Ablagestapel.",
         "name": "Umbau"
     },
@@ -2923,7 +2923,7 @@
         "name": "Sack voll Kostbarkeiten"
     },
     "Sacred Grove": {
-        "description": "+1 Kauf<br>+3 Coins<br>Empfange eine Gabe. Wenn diese nicht +1 Coins gibt, darf jeder Mitspieler sie auch empfangen.",
+        "description": "+1 Kauf<br>+3 Coins<n>Empfange eine Gabe. Wenn diese nicht +1 Coins gibt, darf jeder Mitspieler sie auch empfangen.",
         "extra": "Du musst die Gabe empfangen. Mit Ausnahme von GESCHENK DES FELDES und GESCHENK DES WALDES, die +1 Coins geben, können alle Mitspieler wählen, ob sie die Gabe ebenfalls empfangen wollen oder nicht. Bei GESCHENK DES FLUSSES zieht jeder Mitspieler, der sich für die Gabe entscheidet, am Ende deines Zuges eine Karte.",
         "name": "Heiliger Hain"
     },
@@ -2988,7 +2988,7 @@
         "name": "Zepter"
     },
     "Scheme": {
-        "description": "+1 Karte<br>+1 Aktion<br><br>In diesem Zug darfst du eine Aktionskarte auf deinen Nachziehstapel legen, wenn du sie aus dem Spiel ablegst.",
+        "description": "+1 Karte<br>+1 Aktion<n>In diesem Zug darfst du eine Aktionskarte auf deinen Nachziehstapel legen, wenn du sie aus dem Spiel ablegst.",
         "extra": "Wenn du diese Karte spielst, ziehst du eine Karte nach, erhältst +1 Aktion und bereitest einen Effekt vor, der später in diesem Zug passiert: einmal, wenn du eine Aktionskarte aus dem Spiel ablegst, darfst du sie auf deinen Nachziehstapel legen. Die Aktionskarte kann das KOMPLOTT selbst sein oder jede andere Aktionskarte, die du im Spiel hast, egal ob du sie vor oder nach dem KOMPLOTT ausgespielt hast. Das KOMPLOTT ist kumulativ; wenn du zwei KOMPLOTTE spielst oder ein KOMPLOTT mit einem THRONSAAL, darfst du bis zu zwei abgelegte Aktionskarten auf deinen Nachziehstapel legen usw.",
         "name": "Komplott"
     },
@@ -3053,7 +3053,7 @@
         "name": "Einsamer Schrein"
     },
     "Secret Cave": {
-        "description": "+1 Karte<br>+1 Aktion<br>Du darfst 3 Handkarten ablehnen. Wenn du das tust, zu Beginn deines nächsten Zuges: +3 Coin.<br><br><i>Erbstück: Wunderlampe</i>",
+        "description": "+1 Karte<br>+1 Aktion<n>Du darfst 3 Handkarten ablehnen. Wenn du das tust, zu Beginn deines nächsten Zuges: +3 Coin.<n><i>Erbstück: Wunderlampe</i>",
         "extra": "In der Spielvorbereitung erhält jeder Spieler ein ERBSTÜCK WUNDERLAMPE und dafür ein KUPFER weniger. Wenn du nicht genau 3 Karten ablegst, wird die GEHEIME HÖHLE in der Aufräumphase abgelegt. Wenn du genau 3 Karten ablegst, bleibt die GEHEIME HÖHLE bis zum Ende des nächsten Zuges im Spiel und du erhältst zu Beginn des nächsten Zuges +3 Coins. Du kannst wählen, 3 Karten abzulegen, auch wenn du weniger als 3 Karten auf der Hand hast und alle deine Handkarten ablegen - den Bonus erhältst du jedoch nicht und du legst die GEHEIME HÖHLE am Ende des Zuges ab. Hast du mehr als 3 Karten auf der Hand, musst du entweder genau 3 Karten oder gar keine ablegen.",
         "name": "Geheime Höhle"
     },
@@ -3064,7 +3064,7 @@
     },
     "Secret Chamber": {
         "description": "Lege eine beliebige Anzahl Karten aus deiner Hand ab: +1 Coin für jede abgelegte Karte.",
-        "extra": "Wenn du die Geheimkammer in deinem Zug ausspielst, legst du zuerst eine beliebige Anzahl Handkarten ab. Du erhältst dann +1 Coin virtuelles Geld für jede abgelegte Karte. Du darfst auch 0 Karten ablegen. Die andere Anweisung auf der Karte tritt nur in Kraft, wenn du sie als Reaktion auf einen Angriff aus deiner Hand aufdeckst. Wenn du das machst, ziehst du zuerst 2 Karten nach und legst dann 2 Karten aus deiner Hand auf den Nachziehstapel. Du kannst 2 beliebige deiner Handkarten auf den Nachziehstapel legen, nicht notwendigerweise die gerade gezogenen. Du kannst auch die Geheimkammer selbst auf den Nachziehstapel legen. Du kannst die Geheimkammer immer aufdecken, wenn ein anderer Spieler einen Angriff ausspielt, auch wenn dich der Angriff nicht betrifft. Du kannst auch mehrere Reaktionskarten bei einem Angriff aufdecken. Du kannst z.B. zuerst die Geheimkammer aufdecken und abwickeln und danach den Angriff mit dem Burggraben abwehren. Die Geheimkammer selbst wehrt einen Angriff nicht ab.",
+        "extra": "Wenn du die Geheimkammer in deinem Zug ausspielst, legst du zuerst eine beliebige Anzahl Handkarten ab. Du erhältst dann +1 Coin virtuelles Geld für jede abgelegte Karte. Du darfst auch 0 Karten ablegen. Die andere Anweisung auf der Karte tritt nur in Kraft, wenn du sie als Reaktion auf einen Angriff aus deiner Hand aufdeckst. Wenn du das machst, ziehst du zuerst 2 Karten nach und legst dann 2 Karten aus deiner Hand auf den Nachziehstapel. Du kannst 2 beliebige deiner Handkarten auf den Nachziehstapel legen, nicht notwendigerweise die gerade gezogenen. Du kannst auch die Geheimkammer selbst auf den Nachziehstapel legen. Du kannst die Geheimkammer immer aufdecken, wenn ein anderer Spieler einen Angriff ausspielt, auch wenn dich der Angriff nicht betrifft. Du kannst auch mehrere Reaktionskarten bei einem Angriff aufdecken. Du kannst z.B. zuerst die Geheimkammer aufdecken und abwickeln und danach den Angriff mit dem BURGGRABEN abwehren. Die Geheimkammer selbst wehrt einen Angriff nicht ab.",
         "name": "Geheimkammer"
     },
     "Secret Passage": {
@@ -3088,7 +3088,7 @@
         "name": "Wächter"
     },
     "Sentry": {
-        "description": "+1 Karte<br>+1 Aktion<n>Sieh dir die obersten 2 Karten deines Nachziehstapels an.<n>Entsorge und/oder lege beliebig viele davon ab.<n>Lege die übrigen Karten in beliebiger Reihenfolge auf deinen Nachziehstapel zurück.",
+        "description": "+1 Karte<br>+1 Aktion<n>Sieh dir die obersten 2 Karten deines Nachziehstapels an. Entsorge und/oder lege beliebig viele davon ab. Lege die übrigen Karten in beliebiger Reihenfolge auf deinen Nachziehstapel zurück.",
         "extra": "Du ziehst 1 Karte und erhältst +1 Aktion.<n>Dann siehst du dir die obersten 2 Karten deines Nachziehstapels an.<n>Du kannst beide Karten entsorgen, beide Karten ablegen oder sie in beliebiger Reihenfolge zurück auf den Nachziehstapel legen.<n>Du kannst aber auch eine entsorgen und eine ablegen, oder eine entsorgen und die andere zurück auf den Nachziehstapel legen, oder eine ablegen und die andere zurücklegen.",
         "name": "Torwächterin"
     },
@@ -3138,7 +3138,7 @@
         "name": "Unterschlüpfe"
     },
     "Shepherd": {
-        "description": "+1 Aktion<br>Lege beliebig viele Punktekarten aus der Hand ab, decke sie dabei auf.<br>+2 Karten pro abgelegter Karte.<br><br><i>Erbstück: Weideland</i>",
+        "description": "+1 Aktion<n>Lege beliebig viele Punktekarten aus der Hand ab, decke sie dabei auf.<br>+2 Karten pro abgelegter Karte.<n><i>Erbstück: Weideland</i>",
         "extra": "In der Spielvorbereitung erhält jeder Spieler ein ERBSTÜCK WEIDELAND und dafür ein KUPFER weniger. Wenn du zum Beispiel 3 Punktekarten (auch ggf. kombinierte) ablegst, ziehst du 6 Karten nach.",
         "name": "Schäferin"
     },
@@ -3208,7 +3208,7 @@
         "name": "Aufwiegler"
     },
     "Skulk": {
-        "description": "+1 Kauf<br>Jeder Mitspieler empfängt die nächste Plage.<line>Wenn du diese Karte nimmst, nimm ein Gold.",
+        "description": "+1 Kauf<n>Jeder Mitspieler empfängt die nächste Plage.<line>Wenn du diese Karte nimmst, nimm ein Gold.",
         "extra": "Wenn du diese Karte ausspielst, decke die oberste Plage auf. Jeder Mitspieler führt die Anweisung darauf (im Uhrzeigersinn, beginnend bei deinem linken Nachbarn) aus. Lege die Plage danach auf den separaten Plagen-Ablagestapel.",
         "name": "Attentäter"
     },
@@ -3263,7 +3263,7 @@
         "name": "Meisterhexe"
     },
     "Souk": {
-        "description": "+1 Kauf<br>+7 Coin<br>–1 Coin pro Handkarte (du kannst nicht weniger als 0 Coin haben).",
+        "description": "+1 Kauf<br>+7 Coin<n>–1 Coin pro Handkarte (du kannst nicht weniger als 0 Coin haben).",
         "extra": "Wenn du zum Beispiel einen SOUK spielst, während du noch 3 andere Karten auf deiner Hand hast, erhältst du +1 Kauf und 7 Coin und verlierst dann 3 Coin, für insgesamt +1 Kauf und +4 Coin. Du kannst nicht weniger als 0 Coin haben, aber wenn du vorher schon Geldwerte bekommen hast (z.B. durch andere Aktionskarten), kannst du diese wieder verlieren. Wenn du einen SOUK nimmst, kannst du bis zu 2 deiner Handkarten entsorgen, du musst aber nicht.",
         "name": "Souk"
     },
@@ -3273,7 +3273,7 @@
         "name": "Spezialistin"
     },
     "Spice Merchant": {
-        "description": "Du darfst eine Geldkarte aus deiner Hand entsorgen, um eins zu wählen:<br><br>+2 Karten und +1 Aktion<br>oder<br>+1 Kauf und +2 coins.",
+        "description": "Du darfst eine Geldkarte aus deiner Hand entsorgen, um eins zu wählen:<n>+2 Karten und +1 Aktion<br>oder<br>+1 Kauf und +2 coins.",
         "extra": "Wenn du diese Karte spielst, darfst du eine beliebige Geldkarte aus deiner Hand entsorgen. Wenn du eine Karte entsorgst, darfst du entscheiden zwischen: +2 Karten und +1 Aktion oder +2 Coins und +1 Kauf. Wenn du keine Karte entsorgen kannst oder willst, führst du keine der angegebenen Anweisungen aus.",
         "name": "Gewürzhändler"
     },
@@ -3413,7 +3413,7 @@
     },
     "Swindler": {
         "description": "+2 Coin<br>Jeder Mitspieler muss die oberste Karte seines Nachziehstapels entsorgen. Der aktive Spieler wählt dafür jeweils eine andere Karte mit gleichem Kartenwert aus, die die Mitspieler dann dafür erhalten.",
-        "extra": "Jeder Mitspieler, beginnend mit dem Spieler links vom Angreifer, muss die oberste Karte von seinem Nachziehstapel aufdecken. Er muss diese Karte entsorgen und du wählst eine Karte aus dem Vorrat, die das gleiche kostet. Diese Karte nimmt sich der Spieler und legt sie bei sich ab. Ist im Vorrat keine Karte mit den gleichen Kosten, erhält der Spieler nichts, muss jedoch die Karte trotzdem entsorgen. Entsorgt er z.B. ein Kupfer, kannst du einen Fluch auswählen, den er nehmen muss. Du kannst auch dieselbe Karte wählen, die er entsorgt hat. Die gewählte Karte muss im Vorrat zur Verfügung stehen. Du kannst also keine Karte aus einem leeren Stapel oder vom Müll wählen. Sind keine Karten mehr im Vorrat, die genau so viel kosten wie die entsorgte Karte, erhält der Spieler nichts. Deckt ein Spieler den Burggraben aus seiner Hand auf, muss er keine Karte vom Nachziehstapel aufdecken und entsorgen und erhält auch keine Karte.",
+        "extra": "Jeder Mitspieler, beginnend mit dem Spieler links vom Angreifer, muss die oberste Karte von seinem Nachziehstapel aufdecken. Er muss diese Karte entsorgen und du wählst eine Karte aus dem Vorrat, die das gleiche kostet. Diese Karte nimmt sich der Spieler und legt sie bei sich ab. Ist im Vorrat keine Karte mit den gleichen Kosten, erhält der Spieler nichts, muss jedoch die Karte trotzdem entsorgen. Entsorgt er z.B. ein Kupfer, kannst du einen Fluch auswählen, den er nehmen muss. Du kannst auch dieselbe Karte wählen, die er entsorgt hat. Die gewählte Karte muss im Vorrat zur Verfügung stehen. Du kannst also keine Karte aus einem leeren Stapel oder vom Müll wählen. Sind keine Karten mehr im Vorrat, die genau so viel kosten wie die entsorgte Karte, erhält der Spieler nichts. Deckt ein Spieler den BURGGRABEN aus seiner Hand auf, muss er keine Karte vom Nachziehstapel aufdecken und entsorgen und erhält auch keine Karte.",
         "name": "Trickser"
     },
     "Sword": {
@@ -3486,7 +3486,7 @@
         "name": "Geschenk der Erde"
     },
     "The Field's Gift": {
-        "description": "+1 Aktion<br>+1 Coin<br>(Bewahre diese Gabe bis zur Aufräumphase auf.)",
+        "description": "+1 Aktion<br>+1 Coin<br><i>(Bewahre diese Gabe bis zur Aufräumphase auf.)</i>",
         "name": "Geschenk des Feldes"
     },
     "The Flame's Gift": {
@@ -3494,7 +3494,7 @@
         "name": "Geschenk des Feuers"
     },
     "The Forest's Gift": {
-        "description": "+1 Kauf<br>+1 Coin<br>(Bewahre diese Gabe bis zur Aufräumphase auf.)",
+        "description": "+1 Kauf<br>+1 Coin<br><i>(Bewahre diese Gabe bis zur Aufräumphase auf.)</i>",
         "name": "Geschenk des Waldes"
     },
     "The Moon's Gift": {
@@ -3507,7 +3507,7 @@
         "name": "Geschenk des Berges"
     },
     "The River's Gift": {
-        "description": "+1 Karte am Ende dieses Zuges.<br>(Bewahre diese Gabe bis zur Aufräumphase auf.)",
+        "description": "+1 Karte am Ende dieses Zuges.<br><i>(Bewahre diese Gabe bis zur Aufräumphase auf.)</i>",
         "extra": "Ziehe die zusätzliche Karte erst, nachdem du deine Kartenhand für den nächsten Zug gezogen hast.",
         "name": "Geschenk des Flusses"
     },
@@ -3538,8 +3538,8 @@
         "name": "Dieb"
     },
     "Throne Room": {
-        "description": "Wähle eine Aktionskarte aus deiner Hand. Spiele diese Aktionskarte zweimal aus.",
-        "extra": "Wähle eine Aktionskarte aus deiner Hand und spiele sie zweimal aus, d.h. du legst die Aktionskarte aus, führst die Anweisungen der Karte komplett aus, nimmst die Karte zurück auf die Hand, legst sie noch einmal aus und führst die Anweisungen erneut aus. Für das doppelte Ausspielen dieser Aktionskarte muss der Spieler keine zusätzlichen Aktionen (+1 Aktion) zur Verfügung haben - sie ist sozusagen „kostenlos“. Legst du zwei THRONSAAL- Karten aus, darfst du zuerst eine Aktion doppelt ausführen und dann eine andere Aktion ebenfalls doppelt ausführen. Du darfst aber nicht ein und dieselbe Aktion viermal ausführen. Erlaubt die doppelt ausgespielte Karte +1 Aktion (z.B. der MARKT ), hast du nach der vollständigen Ausführung des THRONSAALS zwei weitere Aktionen zur Verfügung. Hättest du zwei MARKT- Karten regulär hintereinander ausgespielt, bliebe dir nur noch eine zusätzliche Aktion zur Verfügung, da das Ausspielen der zweiten Marktkarte schon die zusätzliche Aktion der ersten Karte aufgebraucht hätte. Beim THRONSAAL ist es besonders wichtig, laut die verbleibende Anzahl an Aktionen mitzuzählen. Du darfst keine weitere Aktion ausspielen, bevor der THRONSAAL komplett abgearbeitet ist.",
+        "description": "Du darfst eine Aktionskarte aus der Hand zweimal ausspielen",
+        "extra": "Spiele den THRONSAAL aus, spiele die ausgewählte Aktionskarte aus, führe die Anweisungen vollständig aus und führe sie dann noch einmal vollständig aus (nimm sie dazwischen NICHT wieder auf die Hand). Die Aktionskarte muss beim zweiten Mal nicht mehr im Spiel sein (z.B. weil sie sich selbst entsorgt hat); du führst ihre Abweisungen dann trotzdem so vollständig wie möglich aus. Für das doppelte Ausspielen dieser Aktionskarte muss der Spieler keine zusätzlichen Aktionen (+1 Aktion) zur Verfügung haben – sie ist sozusagen „kostenlos“. Legst du zwei THRONSAAL-Karten aus, darfst du zuerst eine Aktion doppelt ausführen und dann eine andere Aktion ebenfalls doppelt ausführen. Du darfst aber nicht ein und dieselbe Aktion viermal ausführen.<br>Erlaubt die doppelt ausgespielte Karte +1 Aktion (z. B. der MARKT), hast du nach der vollständigen Ausführung des THRONSAALS zwei weitere Aktionen zur Verfügung. Hättest du zwei MARKT-Karten regulär hintereinander ausgespielt, bliebe dir nur noch eine zusätzliche Aktion zur Verfügung, da das Ausspielen der zweiten Marktkarte schon die zusätzliche Aktion der ersten Karte aufgebraucht hätte. Beim THRONSAAL ist es besonders wichtig, laut die verbleibende Anzahl an Aktionen mitzuzählen. Du darfst keine weitere Aktion ausspielen, bevor der THRONSAAL komplett abgearbeitet ist.",
         "name": "Thronsaal"
     },
     "Tiara": {
@@ -3613,7 +3613,7 @@
         "name": "Bürger"
     },
     "Tracker": {
-        "description": "+1 Coin<br>Empfange eine Gabe.<line>Wenn diese Karte im Spiel ist und du eine Karte nimmst, darfst du die genommene Karte auf deinen Nachziehstapel legen.<br><br><i>Erbstück: Beutel</i>",
+        "description": "+1 Coin<br>Empfange eine Gabe.<line>Wenn diese Karte im Spiel ist und du eine Karte nimmst, darfst du die genommene Karte auf deinen Nachziehstapel legen.<n><i>Erbstück: Beutel</i>",
         "extra": "In der Spielvorbereitung erhält jeder Spieler ein ERBSTÜCK BEUTEL und dafür ein KUPFER weniger. Wenn du diese Karte ausspielst und danach mehr als eine Karte nimmst (kaufst oder auf andere Art und Weise nimmst), darfst du für jede genommene Karte neu entscheiden, ob du sie auf deinen Nachziehstapel legst. Wenn du die durch den FÄHRTENSUCHER empfangene Gabe ausführst und dadurch eine Karte nimmst (z.B. ein SILBER durch GESCHENK DES BERGES), darfst du diese auf deinen Nachziehstapel legen.",
         "name": "Fährtensucher"
     },
@@ -3634,7 +3634,7 @@
     },
     "Trader": {
         "description": "Entsorge eine deiner Handkarten. 1 Coin, das die entsorgte Karte kostet, ein Silber.<line>Wenn du eine Karte nimmst, darfst du diese Karte aus deiner Hand aufdecken, um jene Karte in ein Silber einzutauschen.",
-        "extra": "Wenn du diese Karte spielst, musst du eine deiner Handkarten entsorgen. Pro 1 Coin, das die entsorgte Karte kostet, nimmst du ein SILBER vom Vorrat. So nimmst du für eine Karte, die (in diesem Moment) 3 Coin kostet, drei SILBER vom Vorrat. Kannst du keine Karte entsorgen, erhältst du auch kein SILBER. Andere Kosten außer _ coins, z.B. Tränke aus Dominion - Die Alchemisten, haben keinen Einfluss<br>Wenn du den FAHRENDEN HÄNDLER als Reaktion einsetzt, weil du (egal ob in deinem Zug oder dem Zug eines Mitspielers) eine Karte genommen hast, deckst du den FAHRENDEN HÄNDLER aus deiner Hand auf. Wenn du das tust, legst du die genommene Karte auf ihren Stapel (auch dann, wenn du sie von woanders her genommen hast) und erhältst ein SILBER vom Vorrat auf deinen Ablagestapel. Im seltenen Fall, dass die genommene Karte nicht auf ihren Stapel gelegt werden kann (weil sie keinen Stapel hat oder sie inzwischen wegbewegt wurde) oder der Silberstapel im Vorrat leer ist, wird keine der beiden Teile (zurücklegen, SILBER erhalten) durchgeführt. Wenn du eine Karte kaufst, du stattdessen aber ein SILBER nimmst, musst du die Kosten der eigentlich gekauften Karte bezahlen. Für Effekte, die sich auf das Nehmen einer Karte beziehen, gilt die Karte, die du genommen hast, immer noch als „genommen“ (und nicht das SILBER). Z.B. könntest du ein GRENZDORF nehmen, es mit einem FAHRENDEN HÄNDLER in ein SILBER eintauschen, dann mit der Fähigkeit des GRENZDORFES ein HERZOGTUM nehmen, welches du mit dem FAHRENDEN HÄNDLER ebenfalls in ein SILBER eintauschst.",
+        "extra": "Wenn du diese Karte spielst, musst du eine deiner Handkarten entsorgen. Pro 1 Coin, das die entsorgte Karte kostet, nimmst du ein SILBER vom Vorrat. So nimmst du für eine Karte, die (in diesem Moment) 3 Coin kostet, drei SILBER vom Vorrat. Kannst du keine Karte entsorgen, erhältst du auch kein SILBER. Andere Kosten außer _ coins, z.B. Potion oder Debt, haben keinen Einfluss.<br>Wenn du den FAHRENDEN HÄNDLER als Reaktion einsetzt, weil du (egal ob in deinem Zug oder dem Zug eines Mitspielers) eine Karte genommen hast, deckst du den FAHRENDEN HÄNDLER aus deiner Hand auf. Wenn du das tust, legst du die genommene Karte auf ihren Stapel (auch dann, wenn du sie von woanders her genommen hast) und erhältst ein SILBER vom Vorrat auf deinen Ablagestapel. Im seltenen Fall, dass die genommene Karte nicht auf ihren Stapel gelegt werden kann (weil sie keinen Stapel hat oder sie inzwischen wegbewegt wurde) oder der Silberstapel im Vorrat leer ist, wird keine der beiden Teile (zurücklegen, SILBER erhalten) durchgeführt. Wenn du eine Karte kaufst, du stattdessen aber ein SILBER nimmst, musst du die Kosten der eigentlich gekauften Karte bezahlen. Für Effekte, die sich auf das Nehmen einer Karte beziehen, gilt die Karte, die du genommen hast, immer noch als „genommen“ (und nicht das SILBER). Z.B. könntest du ein GRENZDORF nehmen, es mit einem FAHRENDEN HÄNDLER in ein SILBER eintauschen, dann mit der Fähigkeit des GRENZDORFES ein HERZOGTUM nehmen, welches du mit dem FAHRENDEN HÄNDLER ebenfalls in ein SILBER eintauschst.",
         "name": "Fahrender Händler"
     },
     "Trading Post": {
@@ -3643,7 +3643,7 @@
         "name": "Handelsposten"
     },
     "Tragic Hero": {
-        "description": "+3 Karten<br>+1 Kauf<br>Wenn du (nach dem Ziehen) 8 oder mehr Handkarten hast, entsorge diese Karte und nimm eine Geldkarte.",
+        "description": "+3 Karten<br>+1 Kauf<n>Wenn du (nach dem Ziehen) 8 oder mehr Handkarten hast, entsorge diese Karte und nimm eine Geldkarte.",
         "extra": "Wenn du nach dem Ziehen der +3 Karten 8 oder mehr Karten auf der Hand hast und diesen TRAGISCHEN HELDEN entsorgen musst, erhältst du trotzdem +1 Kauf. Kannst du den TRAGISCHEN HELDEN nicht entsorgen (weil du ihn zum Beispiel mit Hilfe des THRONSAALS (aus dem Basisspiel) zweimal gespielt und bereits entsorgt hast), nimmst du trotzdem eine Geldkarte.",
         "name": "Tragischer Held"
     },
@@ -3748,7 +3748,7 @@
     },
     "Tunnel": {
         "description": "2 <*VP*><line>Wenn du diese Karte außerhalb der Aufräumphase ablegst, darfst du sie aufdecken, um ein Gold zu nehmen.",
-        "extra": "Diese Karte ist sowohl eine Punktekarte als auch eine Reaktionskarte. Wenn du durch eine Anweisung auf einer Karte (egal ob in deinem Zug oder dem Zug eines Mitspielers/einer Mitspielerin) gezwungen wirst, eine Karte außerhalb der normalen Aufräumphase abzulegen und du dich für einen TUNNEL entscheidest, darfst du diesen aufdecken, bevor du ihn ablegst. Wenn du das tust, nimm ein GOLD vom Vorrat und lege dieses auf deinen Ablagestapel. Wenn der TUNNEL normalerweise nicht aufgedeckt würde (z.B. durch den KARTOGRAPHEN), musst du ihn aufdecken, um dir ein GOLD zu nehmen. Du musst den TUNNEL nicht aufdecken (und dementsprechend auch kein GOLD nehmen), wenn du ihn ablegst. Die Reaktion wird nicht ausgelöst, wenn du die Karte auf deinen Ablagestapel legst, ohne sie aufzudecken. Du kannst die Karte nicht aufdecken, wenn du sie gerade genommen oder gekauft hast. Du kannst den TUNNEL auch nicht aufdecken, wenn du z.B. durch den KANZLER (Dominion - Basisspiel) deinen Nachziehstapel ablegst oder wenn durch die BESESSENHEIT (Dominion - Die Alchemisten) entsorgte Karten auf deinen Ablagestapel gelegt werden. Die Reaktion setzt auch nicht ein, wenn du den TUNNEL regulär in der Aufräumphase ablegst.",
+        "extra": "Diese Karte ist sowohl eine Punktekarte als auch eine Reaktionskarte. Wenn du durch eine Anweisung auf einer Karte (egal ob in deinem Zug oder dem Zug eines Mitspielers/einer Mitspielerin) gezwungen wirst, eine Karte außerhalb der normalen Aufräumphase abzulegen und du dich für einen TUNNEL entscheidest, darfst du diesen aufdecken, bevor du ihn ablegst. Wenn du das tust, nimm ein GOLD vom Vorrat und lege dieses auf deinen Ablagestapel.<br>Wenn der TUNNEL normalerweise nicht aufgedeckt würde (z.B. durch den KARTOGRAPHEN), musst du ihn aufdecken, um dir ein GOLD zu nehmen. Du musst den TUNNEL nicht aufdecken (und dementsprechend auch kein GOLD nehmen), wenn du ihn ablegst. Die Reaktion wird nicht ausgelöst, wenn du die Karte auf deinen Ablagestapel legst, ohne sie aufzudecken. Du kannst die Karte nicht aufdecken, wenn du sie gerade genommen oder gekauft hast. Du kannst den TUNNEL auch nicht aufdecken, wenn du z.B. durch den KANZLER (Dominion - Basisspiel) deinen Nachziehstapel ablegst oder wenn durch die BESESSENHEIT (Dominion - Die Alchemisten) entsorgte Karten auf deinen Ablagestapel gelegt werden. Die Reaktion setzt auch nicht ein, wenn du den TUNNEL regulär in der Aufräumphase ablegst.",
         "name": "Tunnel"
     },
     "Underling": {
@@ -3792,7 +3792,7 @@
         "name": "Vampirin / Fledermaus"
     },
     "Vassal": {
-        "description": "+2 Geld<n>Lege die oberste Karte deines Nachziehstapels ab.<n>Ist es eine Aktionskarte, darfst du sie ausspielen.",
+        "description": "+2 Coin<n>Lege die oberste Karte deines Nachziehstapels ab. Ist es eine Aktionskarte, darfst du sie ausspielen.",
         "extra": "Ist die aufgedeckte Karte eine Aktionskarte (auch ggf. kombinierte), darfst du sie sofort ausspielen.<n>Wenn du sie ausspielst, legst du sie in deinen Spielbereich und führst sofort die Anweisungen darauf aus.<n>Dafür benötigst du keine zusätzliche Aktion.<n>Das Ausspielen der Aktionskarte verbraucht auch keine freie oder zusätzliche Aktion, die du durch das Ausspielen anderer Karten bereits gesammelt hast.",
         "name": "Vasall"
     },
@@ -4017,7 +4017,7 @@
         "name": "Werft"
     },
     "Wheelwright": {
-        "description": "+1 Karte<br>+1 Aktion<br><br>Du darfst eine Karte ablegen, um eine Aktionskarte zu nehmen, die gleich viel oder weniger kostet als die abgelegte Karte.",
+        "description": "+1 Karte<br>+1 Aktion<n>Du darfst eine Karte ablegen, um eine Aktionskarte zu nehmen, die gleich viel oder weniger kostet als die abgelegte Karte.",
         "extra": "Du darfst jeden beliebigen Kartentyp ablegen, aber die genommene Karte muss eine Aktionskarte sein. Wenn du eine Aktionskarte ablegst, kannst du eine gleiche Aktionskarte nehmen.",
         "name": "Radmacherin"
     },
@@ -4027,7 +4027,7 @@
         "name": "Wilde Jagd"
     },
     "Will-o'-Wisp": {
-        "description": "+1 Karte<br>+1 Aktion<br>Decke die oberste Karte deines Nachziehstapels auf. Wenn sie 2 Coin oder weniger kostet, nimm sie auf die Hand.<br><br><i>(Diese Karte gehört nicht zum Vorrat.)</i>",
+        "description": "+1 Karte<br>+1 Aktion<n>Decke die oberste Karte deines Nachziehstapels auf. Wenn sie 2 Coin oder weniger kostet, nimm sie auf die Hand.<n><i>(Diese Karte gehört nicht zum Vorrat.)</i>",
         "extra": "Diese ERSCHEINUNG wird nur verwendet, wenn die Königreichkarte EXORZISTIN und/oder eine beliebige Königreichkarte mit dem Typ SEGEN (➛ GESCHENK DES SUMPFES) verwendet wird. Diese Karte kann nicht gekauft werden - sie kann nur durch die Anweisung auf der Königreichkarte EXORZISTIN oder der Gabe GESCHENK DES SUMPFES genommen werden. Kostet die aufgedeckte Karte nicht 2 Coins oder weniger, lege sie auf deinen Nachziehstapel zurück.",
         "name": "Irrlicht"
     },
@@ -4042,7 +4042,7 @@
         "name": "Weinhändler"
     },
     "Wish": {
-        "description": "+1 Aktion<br>Lege diese Karte zurück auf ihren Stapel. Wenn du das getan hast, nimm eine Karte auf die Hand, die bis zu 6 coin kostet.<br><br><i>(Diese Karte gehört nicht zum Vorrat.)</i>",
+        "description": "+1 Aktion<n>Lege diese Karte zurück auf ihren Stapel. Wenn du das getan hast, nimm eine Karte auf die Hand, die bis zu 6 coin kostet.<n><i>(Diese Karte gehört nicht zum Vorrat.)</i>",
         "extra": "Diese Karte wird nur verwendet, wenn die Königreichkarte KOBOLD und/oder GEHEIME HÖHLE (➛ ERBSTÜCK WUNDERLAMPE) verwendet wird. Diese Karte kann nicht gekauft werden - sie kann nur durch die Anweisung auf der Königreichkarte KOBOLD oder dem ERBSTÜCK WUNDERLAMPE genommen werden. Du darfst nur dann eine Karte nehmen, wenn du den WUNSCH auf seinen Stapel zurückgelegt hast. Tust du das nicht, z.B. weil du ihn mit Hilfe des THRONSAALS (aus dem Basisspiel) doppelt ausgespielt hast und ihn beim zweiten Mal nicht mehr zurücklegen kannst, darfst du keine Karte nehmen. Nimmst du eine Karte, die normalerweise woanders hingelegt werden würde (z.B. NOMADENCAMP aus Hinterland), nimm sie trotzdem auf die Hand.",
         "name": "Wunsch"
     },
@@ -4052,12 +4052,12 @@
         "name": "Wunschbrunnen"
     },
     "Witch": {
-        "description": "+2 Karten<br>Jeder Mitspieler muss sich eine Fluchkarte nehmen.",
+        "description": "+2 Karten<n>Jeder Mitspieler muss sich einen Fluch nehmen.",
         "extra": "Wenn du die HEXE spielst und nicht mehr genügend Fluchkarten vorrätig sind, werden diese im Uhrzeigersinn (beginnend mit deinem linken Nachbarn) verteilt. Die Mitspieler legen die Fluchkarten sofort auf ihren Ablagestapel. Du ziehst immer 2 Karten von deinem Nachziehstapel, auch wenn keine Fluchkarten mehr im Vorrat sind.",
         "name": "Hexe"
     },
     "Witch's Hut": {
-        "description": "+4 Karten<br><br>Lege 2 Karten aufgedeckt ab. Wenn beides Aktionskarten sind, nimmt jeder Mitspieler einen Fluch",
+        "description": "+4 Karten<n>Lege 2 Karten aufgedeckt ab. Wenn beides Aktionskarten sind, nimmt jeder Mitspieler einen Fluch",
         "extra": "Du musst beide abgelegte Karten aufdecken, auch wenn sie nicht beide Aktionskarten sind. Wenn sie beide Aktionskarten sind – auch wenn sie zusätzlich noch andere Typen enthalten – nehmen alle Mitspieler:innen einen FLUCH.",
         "name": "Hexenhütte"
     },
@@ -4087,7 +4087,7 @@
         "name": "Arbeiterdorf"
     },
     "Workshop": {
-        "description": "Nimm dir eine Karte, die bis zu vier kostet.",
+        "description": "Nimm dir eine Karte, die bis zu 4 Coin kostet.",
         "extra": "Nimm dir eine Karte aus dem Vorrat und lege diese sofort auf deinen Ablagestapel. Du kannst weder Geldkarten noch zusätzlich über Aktionskarten erhaltenes Geld oder Münzen (bei Erweiterungen mit Münzen) einsetzen, um den angegebenen Betrag auf der Karte zu erhöhen.",
         "name": "Werkstatt"
     },
@@ -4111,7 +4111,7 @@
         "name": "Zombie-Maurer"
     },
     "Zombie Spy": {
-        "description": "+1 Karte<br>+1 Aktion<br>Sieh die oberste Karte deines Nachziehstapels an. Lege sie ab oder zurück auf den Nachziehstapel.",
+        "description": "+1 Karte<br>+1 Aktion<n>Sieh die oberste Karte deines Nachziehstapels an. Lege sie ab oder zurück auf den Nachziehstapel.",
         "extra": "Ziehe eine Karte, bevor du dir die oberste Karte des Nachziehstapels ansiehst.",
         "name": "Zombie-Spion"
     },
