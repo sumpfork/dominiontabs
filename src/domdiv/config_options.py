@@ -1,3 +1,5 @@
+import argparse
+import math
 import os
 import sys
 
@@ -40,6 +42,21 @@ DEFAULT_TAB_HEIGHT_CM = 0.9
 def add_opt(options, option, value):
     assert not hasattr(options, option)
     setattr(options, option, value)
+
+
+def finite_float(s):
+    """argparse type: like float, but rejects nan and inf."""
+    v = float(s)
+    if not math.isfinite(v):
+        raise ValueError(s)
+    return v
+
+
+def tab_width(s):
+    v = finite_float(s)
+    if v < 0.5:
+        raise argparse.ArgumentTypeError(f"tab width must be at least 0.5cm, got {s}")
+    return v
 
 
 def build_parser():
@@ -113,13 +130,13 @@ def build_parser():
     )
     group_basic.add_argument(
         "--debt-cost",
-        type=float,
+        type=finite_float,
         default=None,
         help="Debt multiplier for weighted cost sorting; omitted by default.",
     )
     group_basic.add_argument(
         "--potion-cost",
-        type=float,
+        type=finite_float,
         default=None,
         help="Potion multiplier for weighted cost sorting; omitted by default.",
     )
@@ -216,7 +233,7 @@ def build_parser():
     )
     group_tab.add_argument(
         "--tabwidth",
-        type=float,
+        type=tab_width,
         default=None,
         help="Width in cm of stick-up tab. "
         f"If not given, defaults to {DEFAULT_TAB_WIDTH_CM}cm (or to the label width in label/tabs-only mode). "
@@ -225,7 +242,7 @@ def build_parser():
     )
     group_tab.add_argument(
         "--tabheight",
-        type=float,
+        type=finite_float,
         default=None,
         help="Height in cm of stick-up tab. "
         f"If not given, defaults to {DEFAULT_TAB_HEIGHT_CM}cm (or to the label tab height in label/tabs-only mode). "
@@ -258,7 +275,7 @@ def build_parser():
     )
     group_tab.add_argument(
         "--tab-artwork-opacity",
-        type=float,
+        type=finite_float,
         default=1.0,
         help="Multiply opacity of tab background art by this value; "
         "can be used to make text show up clearer on dark backrounds, "
@@ -623,14 +640,14 @@ def build_parser():
     )
     group_wrapper.add_argument(
         "--head-height",
-        type=float,
+        type=finite_float,
         default=0.0,
         help="Height of the top panel in centimeters "
         "(a value of 0 uses tab height or card height as appropriate).",
     )
     group_wrapper.add_argument(
         "--tail-height",
-        type=float,
+        type=finite_float,
         default=0.0,
         help="Height of the bottom panel in centimeters "
         "(a value of 0 uses tab height or card height as appropriate).",
@@ -649,7 +666,7 @@ def build_parser():
     )
     group_wrapper.add_argument(
         "--thickness",
-        type=float,
+        type=finite_float,
         default=2.0,
         help="Thickness of a stack of 60 cards (Copper) in centimeters. "
         "Typically unsleeved cards are 2.0, thin sleeved cards are 2.4, and thick sleeved cards are 3.2. "
@@ -677,13 +694,13 @@ def build_parser():
     )
     group_wrapper.add_argument(
         "--notch-length",
-        type=float,
+        type=finite_float,
         default=0.0,
         help="Sets the length of thumb notches in centimeters.",
     )
     group_wrapper.add_argument(
         "--notch-height",
-        type=float,
+        type=finite_float,
         default=0.0,
         help="Sets the height of thumb notches in centimeters.",
     )
@@ -706,47 +723,47 @@ def build_parser():
     )
     group_printing.add_argument(
         "--linewidth",
-        type=float,
+        type=finite_float,
         default=0.1,
         help="Width of lines for card outlines and crop marks.",
     )
     group_printing.add_argument(
         "--front-offset",
-        type=float,
+        type=finite_float,
         dest="front_offset",
         default=0,
         help="Front page horizontal offset points to shift to the right. Only needed for some printers.",
     )
     group_printing.add_argument(
         "--front-offset-height",
-        type=float,
+        type=finite_float,
         dest="front_offset_height",
         default=0,
         help="Front page vertical offset points to shift upward. Only needed for some printers.",
     )
     group_printing.add_argument(
         "--back-offset",
-        type=float,
+        type=finite_float,
         dest="back_offset",
         default=0,
         help="Back page horizontal offset points to shift to the right. Only needed for some printers.",
     )
     group_printing.add_argument(
         "--back-offset-height",
-        type=float,
+        type=finite_float,
         dest="back_offset_height",
         default=0,
         help="Back page vertical offset points to shift upward. Only needed for some printers.",
     )
     group_printing.add_argument(
         "--vertical-gap",
-        type=float,
+        type=finite_float,
         default=0.0,
         help="Vertical gap between dividers in centimeters.",
     )
     group_printing.add_argument(
         "--horizontal-gap",
-        type=float,
+        type=finite_float,
         default=0.0,
         help="Horizontal gap between dividers in centimeters.",
     )
@@ -788,13 +805,13 @@ def build_parser():
     )
     group_printing.add_argument(
         "--cropmarkLength",
-        type=float,
+        type=finite_float,
         default=0.2,
         help="Length of actual drawn cropmark in centimeters.",
     )
     group_printing.add_argument(
         "--cropmarkSpacing",
-        type=float,
+        type=finite_float,
         default=0.1,
         help="Spacing between card and the start of the cropmark in centimeters.",
     )
@@ -1127,45 +1144,55 @@ def clean_opts(options):
 
 
 def parse_dimensions(dimensionsStr):
-    x, y = dimensionsStr.upper().split("X", 1)
-    return (float(x) * cm, float(y) * cm)
+    try:
+        x, y = (float(v) for v in dimensionsStr.upper().split("X", 1))
+    except ValueError:
+        raise ValueError(
+            f"Invalid dimensions '{dimensionsStr}', expected '<width>x<height>' in cm"
+        )
+    if not all(math.isfinite(v) and v >= 0 for v in (x, y)):
+        raise ValueError(f"Invalid dimensions '{dimensionsStr}', must be >= 0")
+    return (x * cm, y * cm)
 
 
 def parse_papersize(spec):
     papersize = None
     if not spec:
         if os.path.exists("/etc/papersize"):
-            papersize = open("/etc/papersize").readline().upper()
+            papersize = open("/etc/papersize").readline().strip().upper()
         else:
             papersize = "LETTER"
     else:
         papersize = spec.upper()
 
+    named = getattr(pagesizes, papersize, None)
+    if isinstance(named, tuple):
+        return named
     try:
-        paperwidth, paperheight = getattr(pagesizes, papersize)
-    except AttributeError:
-        try:
-            paperwidth, paperheight = parse_dimensions(papersize)
-            logger.info(
-                (
-                    f"Using custom paper size, {paperwidth / cm:.2f}cm x {paperheight / cm:.2f}cm"
-                )
-            )
-        except ValueError:
-            paperwidth, paperheight = pagesizes.LETTER
+        paperwidth, paperheight = parse_dimensions(papersize)
+    except ValueError:
+        if not spec:
+            # unusable system default, not the user's fault
+            return pagesizes.LETTER
+        raise ValueError(
+            f"Invalid paper size '{spec}', expected a name like A4 or LETTER, "
+            "or '<width>x<height>' in cm"
+        )
+    logger.info(
+        f"Using custom paper size, {paperwidth / cm:.2f}cm x {paperheight / cm:.2f}cm"
+    )
     return paperwidth, paperheight
 
 
 def parse_cardsize(spec, sleeved):
-    spec = spec.upper()
-    if spec == "SLEEVED" or sleeved:
+    if spec.upper() == "SLEEVED" or sleeved:
         dominionCardWidth, dominionCardHeight = (9.4 * cm, 6.15 * cm)
         logger.info(
             (
                 f"Using sleeved card size, {dominionCardWidth / cm:.2f}cm x {dominionCardHeight / cm:.2f}cm"
             )
         )
-    elif spec in ["NORMAL", "UNSLEEVED"]:
+    elif spec.upper() in ["NORMAL", "UNSLEEVED"]:
         dominionCardWidth, dominionCardHeight = (9.1 * cm, 5.9 * cm)
         logger.info(
             (
@@ -1174,6 +1201,8 @@ def parse_cardsize(spec, sleeved):
         )
     else:
         dominionCardWidth, dominionCardHeight = parse_dimensions(spec)
+        if not (dominionCardWidth > 0 and dominionCardHeight > 0):
+            raise ValueError(f"Invalid card size '{spec}', must be > 0")
         logger.info(
             (
                 f"Using custom card size, {dominionCardWidth / cm:.2f}cm x {dominionCardHeight / cm:.2f}cm"
