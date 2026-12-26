@@ -57,7 +57,7 @@ class CardSorter(object):
 
         if order == "global":
             self.sort_key = self.by_global_sort_key
-        elif order == "colour" or order == "color":
+        elif order == "colour":
             self.sort_key = self.by_colour_sort_key
         elif order == "cost":
             self.sort_key = self.by_cost_sort_key
