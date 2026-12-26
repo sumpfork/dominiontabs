@@ -3,6 +3,7 @@ import math
 import numbers
 import os
 import re
+from io import BytesIO
 
 from loguru import logger
 from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
@@ -1835,6 +1836,9 @@ class DividerDrawer(object):
         text = text.replace("'", "’")
         text, caps, small, font = self.smallCapsConfig(text, fontSize, style)
 
+        if not self.registeredFonts.get(font):
+            return
+
         pilcaps = ImageFont.truetype(self.registeredFonts[font], caps * scale)
         pilsmall = ImageFont.truetype(self.registeredFonts[font], small * scale)
 
@@ -1867,7 +1871,6 @@ class DividerDrawer(object):
 
         im = im.filter(ImageFilter.MinFilter(size=3))
         im = im.filter(ImageFilter.GaussianBlur(radius=20))
-        from io import BytesIO
 
         imageBytes = BytesIO()
         im.save(imageBytes, "PNG")
