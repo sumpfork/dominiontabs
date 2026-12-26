@@ -1,0 +1,54 @@
+name: Release
+
+on:
+  workflow_dispatch:
+    inputs:
+      bump:
+        description: Version part to increase
+        type: choice
+        options: [patch, minor, major]
+        required: true
+
+concurrency: release
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    if: github.ref == 'refs/heads/master'
+    uses: ./.github/workflows/lint_and_test.yml
+
+  release:
+    needs: test
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+      - uses: astral-sh/setup-uv@v10.4.2
+      - name: Check that the package builds
+        run: uv build
+      - name: Tag and create release
+        env:
+          BUMP: ${{ inputs.bump }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          latest=$(gh release view --json tagName -q .tagName)
+          IFS=. read -r major minor patch <<< "${latest#v}"
+          case "$BUMP" in
+            major) next="v$((major + 1)).0.0" ;;
+            minor) next="v$major.$((minor + 1)).0" ;;
+            patch) next="v$major.$minor.$((patch + 1))" ;;
+          esac
+          # gh would silently release an existing tag's commit instead of this one
+          if git rev-parse -q --verify "refs/tags/$next"; then
+            echo "::error::Tag $next already exists"
+            exit 1
+          fi
+          gh release create "$next" --target "$GITHUB_SHA" --title "$next" --generate-notes
+          # Releases created with GITHUB_TOKEN don't trigger publish.yml's release event
+          gh workflow run publish.yml --ref "$next"
