@@ -1834,7 +1834,6 @@ class DividerDrawer(object):
 
         text = text.replace("'", "’")
         text, caps, small, font = self.smallCapsConfig(text, fontSize, style)
-        line_width = self.nameWidth(text, fontSize, style)
 
         pilcaps = ImageFont.truetype(self.registeredFonts[font], caps * scale)
         pilsmall = ImageFont.truetype(self.registeredFonts[font], small * scale)
@@ -1868,7 +1867,6 @@ class DividerDrawer(object):
 
         im = im.filter(ImageFilter.MinFilter(size=3))
         im = im.filter(ImageFilter.GaussianBlur(radius=20))
-        # im = im.filter(ImageFilter.BoxBlur(radius=35))
         from io import BytesIO
 
         imageBytes = BytesIO()
