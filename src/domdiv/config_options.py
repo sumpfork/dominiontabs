@@ -101,6 +101,7 @@ def build_parser():
     group_basic.add_argument(
         "--order",
         choices=ORDER_CHOICES,
+        type=lambda s: {"color": "colour"}.get(s, s),
         default="expansion",
         dest="order",
         help="Sort order for the dividers: "
