@@ -1,10 +1,12 @@
 import functools
+import math
 import numbers
 import os
 import re
+from io import BytesIO
 
 from loguru import logger
-from PIL import Image, ImageEnhance
+from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
 from reportlab.lib.enums import TA_CENTER, TA_JUSTIFY, TA_LEFT
 from reportlab.lib.styles import getSampleStyleSheet
 from reportlab.lib.units import cm
@@ -480,6 +482,7 @@ class DividerDrawer(object):
         self.canvas = None
         self.pages = None
         self.options = options
+        self.registeredFonts = {}
 
     def draw(self, cards=None, options=None):
         if cards is None:
@@ -707,6 +710,11 @@ class DividerDrawer(object):
                 )
             )
             registered[font] = fontpath
+            self.registeredFonts[font] = (
+                fontpath
+                if is_local
+                else str(resource_handling.get_resource_filepath(fontpath))
+            )
 
     def drawTextPages(self, pages, margin=1.0, fontsize=10, leading=10, spacer=0.05):
         s = getSampleStyleSheet()["BodyText"]
@@ -1810,9 +1818,73 @@ class DividerDrawer(object):
                 and "Duration" not in card.types
             ):
                 self.canvas.setFillColorRGB(1, 1, 1)
+
+            if "Night" in card.types and (
+                "Duration" in card.types or "Action" in card.types
+            ):
+                self.drawDropShadow(
+                    line, fontSize, w, h, (tabWidth, tabHeight), style=style
+                )
+
             self.drawSmallCaps(line, fontSize, w, h, style=style)
 
         self.canvas.restoreState()
+
+    def drawDropShadow(self, text, fontSize, x, y, tabSize, style="Name"):
+        scale = 18  # scale factor (pt->px) for the PIL image, to get good resolution on the blur effect
+
+        text = text.replace("'", "’")
+        text, caps, small, font = self.smallCapsConfig(text, fontSize, style)
+
+        if not self.registeredFonts.get(font):
+            return
+
+        pilcaps = ImageFont.truetype(self.registeredFonts[font], caps * scale)
+        pilsmall = ImageFont.truetype(self.registeredFonts[font], small * scale)
+
+        im = Image.new(
+            "RGBA",
+            (math.floor(tabSize[0] * scale), math.floor(tabSize[1] * scale)),
+            color=(255, 255, 255, 0),
+        )
+        d = ImageDraw.Draw(im)
+
+        text_x = x
+        text_y = im.height - (y * scale)  # + (caps * scale * 0.05)
+
+        for i, word in enumerate(text.split()):
+            if i != 0:
+                d.text((text_x * scale, text_y), " ", "#fff", pilcaps, anchor="ls")
+                text_x += pdfmetrics.stringWidth(" ", font, caps)
+            if small == caps:
+                for char in word:
+                    d.text((text_x * scale, text_y), char, "#fff", pilcaps, anchor="ls")
+                    text_x += pdfmetrics.stringWidth(char, font, caps)
+            else:
+                d.text((text_x * scale, text_y), word[0], "#fff", pilcaps, anchor="ls")
+                text_x += pdfmetrics.stringWidth(word[0], font, caps)
+                for char in word[1:]:
+                    d.text(
+                        (text_x * scale, text_y), char, "#fff", pilsmall, anchor="ls"
+                    )
+                    text_x += pdfmetrics.stringWidth(char, font, small)
+
+        im = im.filter(ImageFilter.MinFilter(size=3))
+        im = im.filter(ImageFilter.GaussianBlur(radius=20))
+
+        imageBytes = BytesIO()
+        im.save(imageBytes, "PNG")
+        imageBytes.seek(0)
+        imr = ImageReader(imageBytes)
+
+        self.canvas.drawImage(
+            imr,
+            0,
+            0,
+            width=tabSize[0],
+            height=tabSize[0] * im.height / im.width,
+            mask="auto",
+        )
 
     def drawSmallCaps(self, text, fontSize, x, y, rightAlign=False, style="Name"):
         # Print small caps text, simulating it if necessary
@@ -2402,12 +2474,13 @@ class DividerDrawer(object):
             options.minHorizontalMargin = options.minmarginheight
             options.minVerticalMargin = options.minmarginwidth
 
-        assert options.numDividersVertical > 0, (
-            "Could not vertically fit the divider on the page"
-        )
-        assert options.numDividersHorizontal > 0, (
-            "Could not horizontally fit the divider on the page"
-        )
+        if options.numDividersVertical <= 0 or options.numDividersHorizontal <= 0:
+            raise ValueError(
+                f"The dividers ({options.dividerWidthReserved / cm:.2f}cm x "
+                f"{options.dividerHeightReserved / cm:.2f}cm) don't fit on the page "
+                f"({options.paperwidth / cm:.2f}cm x {options.paperheight / cm:.2f}cm) "
+                "with its margins"
+            )
 
         if not options.fixedMargins:
             # dynamically max margins
@@ -2564,28 +2637,27 @@ class DividerDrawer(object):
             page = []
             last_item = len(pageItems) - 1
             last_row = (rows - 1) - (last_item // columns)
-            for i in range(numPerPage):
-                if pageItems and i < len(pageItems):
-                    # Given a CardPlot object called item, its number on the page, and the page number
-                    # Return/set the items x,y,rotation, crop mark settings, and page number
-                    # For x,y assume the canvas has already been adjusted for the margins
-                    x = i % columns
-                    y = (rows - 1) - (i // columns)
-                    pageItems[i].x = x * options.dividerWidthReserved
-                    pageItems[i].y = y * options.dividerHeightReserved
-                    pageItems[i].cropOnTop = (y == rows - 1) or RoomForCropV
-                    pageItems[i].cropOnBottom = (
-                        (y == last_row)
-                        or (y == last_row + 1 and x > last_item % columns)
-                        or RoomForCropV
-                    )
-                    pageItems[i].cropOnLeft = (x == 0) or RoomForCropH
-                    pageItems[i].cropOnRight = (
-                        (x == columns - 1) or (i == last_item) or RoomForCropH
-                    )
-                    # pageItems[i].rotation = 0
-                    pageItems[i].page = pageNum + 1
-                    page.append(pageItems[i])
+            for i, item in enumerate(pageItems):
+                # Given a CardPlot object called item, its number on the page, and the page number
+                # Return/set the items x,y,rotation, crop mark settings, and page number
+                # For x,y assume the canvas has already been adjusted for the margins
+                x = i % columns
+                y = (rows - 1) - (i // columns)
+                item.x = x * options.dividerWidthReserved
+                item.y = y * options.dividerHeightReserved
+                item.cropOnTop = (y == rows - 1) or RoomForCropV
+                item.cropOnBottom = (
+                    (y == last_row)
+                    or (y == last_row + 1 and x > last_item % columns)
+                    or RoomForCropV
+                )
+                item.cropOnLeft = (x == 0) or RoomForCropH
+                item.cropOnRight = (
+                    (x == columns - 1) or (i == last_item) or RoomForCropH
+                )
+                # item.rotation = 0
+                item.page = pageNum + 1
+                page.append(item)
 
             pages.append((options.horizontalMargin, options.verticalMargin, page))
         return pages
