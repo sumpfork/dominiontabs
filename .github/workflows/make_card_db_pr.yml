@@ -19,7 +19,7 @@ jobs:
     steps:
       - name: Download PR context artifact
         id: pr-context
-        uses: actions/github-script@v8
+        uses: actions/github-script@v9
         with:
           result-encoding: string
           script: |
@@ -55,14 +55,14 @@ jobs:
         run: |
           echo "pr_number=$(tr -d '\r\n' < pr_number)" >> "$GITHUB_OUTPUT"
           echo "base_branch=$(tr -d '\r\n' < base_branch)" >> "$GITHUB_OUTPUT"
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         if: ${{ steps.pr-context.outputs.result == 'found_pr_context' }}
         with:
           ref: ${{ steps.read-pr-context.outputs.base_branch }}
       - name: Download compiled card DB artifact
         id: compiled-card-db
         if: ${{ steps.pr-context.outputs.result == 'found_pr_context' }}
-        uses: actions/github-script@v8
+        uses: actions/github-script@v9
         with:
           result-encoding: string
           script: |
@@ -93,7 +93,7 @@ jobs:
             return 'found_compiled_card_db';
       - name: Close stale auto PRs if no card DB changes
         if: ${{ steps.pr-context.outputs.result == 'found_pr_context' && steps.compiled-card-db.outputs.result == 'no_compiled_card_db' }}
-        uses: actions/github-script@v8
+        uses: actions/github-script@v9
         env:
           AUTO_PR_BRANCH: auto-card-db/source-pr-${{ steps.read-pr-context.outputs.pr_number }}
           SOURCE_PR_NUMBER: ${{ steps.read-pr-context.outputs.pr_number }}
@@ -158,7 +158,7 @@ jobs:
             src/domdiv/card_db/
       - name: Comment on PR
         if: ${{ steps.compiled-card-db.outputs.result == 'found_compiled_card_db' }}
-        uses: actions/github-script@v8
+        uses: actions/github-script@v9
         env:
           SOURCE_PR_NUMBER: ${{ steps.read-pr-context.outputs.pr_number }}
           THIS_PR_NUMBER: ${{ steps.make-pr.outputs.pull-request-number }}
