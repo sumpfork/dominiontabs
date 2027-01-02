@@ -8,10 +8,10 @@ jobs:
   compile_card_db:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - name: Resolve PR context
         id: resolve-pr
-        uses: actions/github-script@v8
+        uses: actions/github-script@v9
         with:
           script: |
             const payload = context.payload;
@@ -21,7 +21,7 @@ jobs:
 
             core.setOutput('source_pr_number', prNumber);
             core.setOutput('base_branch', baseBranch);
-      - uses: actions/setup-python@v6
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.13"
       - uses: astral-sh/setup-uv@v10.4.2
@@ -59,7 +59,7 @@ jobs:
           printf '%s\n' "${{ steps.resolve-pr.outputs.base_branch }}" > pr_context/base_branch
       - name: Upload PR context artifact
         if: ${{ steps.resolve-pr.outputs.source_pr_number != '' }}
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v7
         with:
           name: pr_context
           path: pr_context
@@ -68,7 +68,7 @@ jobs:
         run: tar -czf compiled_card_db.tgz src/domdiv/card_db
       - name: Upload compiled card DB artifact
         if: ${{ steps.compare.outputs.cardb_target == 'true' }}
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v7
         with:
           name: compiled-card-db
           path: compiled_card_db.tgz
