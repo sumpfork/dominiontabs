@@ -711,6 +711,12 @@ def build_parser():
         "Printing", "Changes how the Dividers are printed."
     )
     group_printing.add_argument(
+        "--plot-stacks",
+        action="store_true",
+        dest="plot_stacks",
+        help="Arrange dividers (2-page example): 1, 3, 5, 7 on the first sheet and 2, 4, 6, 8 on the next so they stack in the intended order after cutting the stack of cardboard.",
+    )
+    group_printing.add_argument(
         "--minmargin",
         dest="minmargin",
         default="1x1",

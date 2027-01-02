@@ -19,7 +19,11 @@ from reportlab.platypus import Paragraph, XPreformatted
 
 from . import resource_handling
 from .cards import Card
-from .config_options import DEFAULT_TAB_HEIGHT_CM, DEFAULT_TAB_WIDTH_CM
+from .config_options import (
+    DEFAULT_TAB_HEIGHT_CM,
+    DEFAULT_TAB_WIDTH_CM,
+    EXPANSION_GLOBAL_GROUP,
+)
 
 
 def split(seq, n):
@@ -2630,6 +2634,47 @@ class DividerDrawer(object):
             options.verticalBorderSpace
             > 2 * (options.cropmarkLength + options.cropmarkSpacing) * cm
         )
+
+        if options.plot_stacks:
+            # instead of plotting 1-2-3-4; 5-6-7-8 plot 1-3-5-7; 2-4-6-8 so that the dividers are in the right order when cut in stacks
+
+            # pad items to full pages
+            c = Card(
+                card_tag="Blank",
+                cardset=EXPANSION_GLOBAL_GROUP,
+                cardset_tag=EXPANSION_GLOBAL_GROUP,
+                cardset_tags=[EXPANSION_GLOBAL_GROUP],
+                randomizer=False,
+                types=("Blank",),
+            )
+            while len(items) % numPerPage != 0:
+                items.append(
+                    CardPlot(
+                        c,
+                        rotation=options.spin if options.spin != 0 else options.rotate,
+                        tabIndex=1,
+                        textTypeFront=options.text_front,
+                        textTypeBack=options.text_back,
+                        stackHeight=c.getStackHeight(options.thickness),
+                        options=options,
+                    )
+                )
+
+            import math
+
+            numPages = math.ceil(len(items) / numPerPage)
+
+            # first, split the items into blocks of numPerPage
+            blocks = [items[i : i + numPages] for i in range(0, len(items), numPages)]
+
+            items = [
+                block[offset]
+                for offset in range(numPages)
+                for block in blocks
+                if offset < len(block)
+            ]
+
+            items = [item for item in items if item is not False]
 
         items = split(items, numPerPage)
         pages = []
