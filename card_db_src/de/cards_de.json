@@ -494,7 +494,7 @@
         "name": "Kartograph"
     },
     "Castles": {
-        "description": "Spielvorbereitung: Sortiert die Schlosskarten nach ihren Kosten und legt diese hierher (die teuerste nach unten und die günstigste nach oben). Bei zwei Spielern wird nur ein Exemplar jeder Schlosskarte verwendet. Es darf immer nur die oberste Karte des Stapels genommen oder gekauft werden.",
+        "description": "Spielvorbereitung: Sortiert die Schlosskarten nach ihren Kosten und legt diese hierher (die teuerste nach unten und die günstigste nach oben). Bei 2 Spielern wird nur ein Exemplar jeder Schlosskarte verwendet. Es darf immer nur die oberste Karte des Stapels genommen oder gekauft werden.",
         "extra": "Der Schloss-Stapel ist ein gemischter Vorratsstapel. Alle Schlösser werden nach Kosten sortiert auf dem Vorratsstapel bereitgelegt (die teuerste zuunterst). Bescheidenes Schloss: Spielst du sie in deiner Kaufphase aus, ist sie 1 Coin wert. Bei Spielende erhältst du pro Karte, die den Typ SCHLOSS beinhaltet, einen 1 <VP>-Marker. Verfallendes Schloss: Diese Karte ist zu Spielende 1 <VP> wert - wie ein ANWESEN. Wenn du diese Karte während des Spiels nimmst, nimm dir einen 1 <VP>-Marker sowie ein SILBER vom Vorrat. Wenn du diese Karte während des Spiels entsorgst, nimm dir einen weiteren 1 <VP>-Marker sowie ein SILBER vom Vorrat. Kleines Schloss: Spielst du sie in deiner Aktionsphase aus, entsorge dieses KLEINE SCHLOSS oder eine andere SCHLOSS-Karte aus deiner Hand. Wenn du das tust, nimm dir die SCHLOSS-Karte vom Vorratsstapel, die zu diesem Zeitpunkt oben liegt. Dies kann eine teurere sein, als die, die du entsorgst. Du musst die Kosten nicht bezahlen. Bei Spielende ist diese Karte 2 <VP> wert. Spukschloss: Diese Karte ist zu Spielende 2 <VP> wert. Wenn du diese Karte während deines Zuges nimmst (kaufst oder auf andere Art und Weise nimmst), nimm dir ein GOLD vom Vorrat. Ist kein GOLD mehr im Vorrat, erhältst du nichts. Außerdem (egal ob du ein GOLD nehmen kannst oder nicht) müssen alle Mitspieler mit 5 oder mehr Handkarten 2 Handkarten auf ihren Nachziehstapel zurücklegen. Da diese Karte keine Angriffskarte ist, dürfen die Mitspieler keine Reaktionskarte spielen. Reiches Schloss: Spielst du sie in deiner Aktionsphase aus, lege beliebig viele Punktekarten (auch ggf. kombinierte) aus deiner Hand ab. Pro abgelegter Karte erhältst du +2 Coins. Bei Spielende ist diese Karte 3 <VP> wert. Ausgedehntes Schloss: Wenn du diese Karte kaufst oder auf andere Art und Weise nimmst, nimm ein HERZOGTUM oder drei ANWESEN. Bei Spielende ist diese Karte 4 <VP> wert. Prunkschloss: Wenn du diese Karte kaufst oder auf andere Art und Weise nimmst, zeige deine Handkarten vor. Nimm einen 1 <VP>-Marker vom Vorrat für jede Punktekarte (auch ggf. kombinierte), die du zu diesem Zeitpunkt auf der Hand oder im Spiel hast. Königsschloss: Bei Spielende erhältst du 2 pro Karte, die den Typ SCHLOSS beinhaltet (inklusive dieser Karte) 2 <VP>.",
         "name": "Schlösser"
     },
@@ -540,7 +540,7 @@
     },
     "Cemetery": {
         "description": "2 <*VP*><line>Wenn du diese Karte nimmst, entsorge bis zu 4 Handkarten.<n><i>Erbstück: Zauberspiegel</i>",
-        "extra": "In der Spielvorbereitung erhält jeder Spieler ein ERBSTÜCK ZAUBERSPIEGEL und dafür ein KUPFER weniger. Wenn du einen FRIEDHOF nimmst, entsorge 0 bis 4 Karten aus deiner Hand.",
+        "extra": "In der Spielvorbereitung erhält jeder Spieler ein ERBSTÜCK ZAUBERSPIEGEL und dafür ein KUPFER weniger. Wenn du einen FRIEDHOF nimmst, entsorge 0 bis 4 Karten aus deiner Hand.<line>Bei 2 Spielern: 8 Karten, bei 3 oder mehr Spielern: 12 Karten.",
         "name": "Friedhof"
     },
     "Cemetery - Haunted Mirror": {
@@ -665,7 +665,7 @@
     },
     "Colony": {
         "description": "10 <*VP*>",
-        "extra": "Diese Karte ist eine Basiskarte und keine Königreichkarte. Spielt ihr ausschließlich mit Königreichkarten aus Blütezeit, wird diese Karte zusätzlich zu den Basis-Punktekarten ANWESEN, HERZOGTUM und PROVINZ in der Spielvorbereitung in den Vorrat gelegt. Bei Spielen mit Königreichkarten aus verschiedenen Editionen oder Erweiterungen entscheidet vor Spielbeginn, ob ihr die KOLONIE in den Vorrat legen wollt oder nicht. Achtet darauf, dass in diesem Fall das Spiel auch endet, wenn der Vorratsstapel KOLONIE leer ist.",
+        "extra": "Diese Karte ist eine Basiskarte und keine Königreichkarte. Spielt ihr ausschließlich mit Königreichkarten aus Blütezeit, wird diese Karte zusätzlich zu den Basis-Punktekarten ANWESEN, HERZOGTUM und PROVINZ in der Spielvorbereitung in den Vorrat gelegt. Bei Spielen mit Königreichkarten aus verschiedenen Editionen oder Erweiterungen entscheidet vor Spielbeginn, ob ihr die KOLONIE in den Vorrat legen wollt oder nicht. Achtet darauf, dass in diesem Fall das Spiel auch endet, wenn der Vorratsstapel KOLONIE leer ist.<line>Bei 2 Spielern: 8 Karten, bei 3 oder mehr Spielern: 12 Karten.",
         "name": "Kolonie"
     },
     "Commerce": {
@@ -930,7 +930,7 @@
     },
     "Distant Lands": {
         "description": "Lege diese Karte auf dein Wirtshaustableau.<line>Wert 4 <VP> falls diese Karte bei Spielende auf deinem Wirtshaustableau liegt.",
-        "extra": "Diese Karte ist eine kombinierte Aktions-, Reserve- und Punktekarte. Wenn du sie ausspielst, lege sie auf dein Wirtshaustableau. Dort bleibt sie bis zum Spielende. Pro FERNE LANDE, die du bei Spielende auf deinem Tableau liegen hast, erhältst du 4 <VP>. Alle anderen FERNE LANDE zählen 0 <VP>.",
+        "extra": "Diese Karte ist eine kombinierte Aktions-, Reserve- und Punktekarte. Wenn du sie ausspielst, lege sie auf dein Wirtshaustableau. Dort bleibt sie bis zum Spielende. Pro FERNE LANDE, die du bei Spielende auf deinem Tableau liegen hast, erhältst du 4 <VP>. Alle anderen FERNE LANDE zählen 0 <VP>.<line>Bei 2 Spielern: 8 Karten, bei 3 oder mehr Spielern: 12 Karten.",
         "name": "Ferne Lande"
     },
     "Distant Shore": {
@@ -975,12 +975,12 @@
     },
     "Duchy": {
         "description": "3 <*VP*>",
-        "extra": "Bei 5 und 6 Spielern: 12 Herzogtümer, Bei 3 und 4 Spielern: 12 Herzogtümer, Bei 2 Spielern: 8 Herzogtümer",
+        "extra": "Bei 2 Spielern: 8 Karten, bei 3 oder mehr Spielern: 12 Karten.",
         "name": "Herzogtum"
     },
     "Duke": {
         "description": "Wert 1 Siegpunkt pro Herzogtum im eigenen Kartensatz.",
-        "extra": "Diese Karte ist die einzige reine Punktekarte unter den Königreichkarten. Sie hat bis zum Ende des Spiels keine Funktion. Bei Spielende erhält der Spieler, der diese Karte in seinem Kartensatz (Nachziehstapel, Handkarten und Ablagestapel) hat, für jedes HERZOGTUM im Kartensatz 1 Siegpunkt. Wer mehrere HERZÖGE besitzt, erhält für jeden HERZOG die entsprechende Anzahl Siegpunkte.",
+        "extra": "Diese Karte ist die einzige reine Punktekarte unter den Königreichkarten. Sie hat bis zum Ende des Spiels keine Funktion. Bei Spielende erhält der Spieler, der diese Karte in seinem Kartensatz (Nachziehstapel, Handkarten und Ablagestapel) hat, für jedes HERZOGTUM im Kartensatz 1 <VP>. Wer mehrere HERZÖGE besitzt, erhält für jeden HERZOG die entsprechende Anzahl Siegpunkte.<line>Bei 2 Spielern: 8 Karten, bei 3 oder mehr Spielern: 12 Karten.",
         "name": "Herzog"
     },
     "Dungeon": {
@@ -1075,7 +1075,7 @@
     },
     "Estate": {
         "description": "1 <*VP*>",
-        "extra": "Bei 5 und 6 Spielern: 12 Anwesen, Bei 3 und 4 Spielern: 12 Anwesen, Bei 2 Spielern: 8 Anwesen",
+        "extra": "Bei 2 Spielern: 8 Karten, bei 3 oder mehr Spielern: 12 Karten.",
         "name": "Anwesen"
     },
     "Exorcist": {
@@ -1115,7 +1115,7 @@
     },
     "Fairgrounds": {
         "description": "Wert 2 <VP> für je 5 Karten mit unterschiedlichem Namen im eigenen Kartensatz (abgerundet).",
-        "extra": " Diese Königreichkarte ist eine Punktekarte, keine Aktionskarte. Sie hat bis zum Ende des Spiels keine Funktion. Bei der Wertung zählt sie 2 <VP> für je volle 5 Karten mit unterschiedlichem Namen im gesamten Kartensatz (Nachziehstapel, Ablagestapel und Handkarten) des Spielers. Bei Spielende suchst du aus deinem gesamten Kartensatz je eine Karte jedes Namens heraus. Diese Karten zählst du und teilst die Anzahl durch 5. Das Ergebnis (abgerundet) multipliziert mit 2 ergibt die Punkte. Hast du 0-4 Karten mit unterschiedlichem Namen erhältst du keine Punkte, für 5-9 Karten 2 <VP>, für 10-14 Karten 4 <VP> usw. Im Spiel zu 3. und 4. werden 12 Karten FESTPLATZ verwendet, im Spiel zu 2. werden 8 Karten FESTPLATZ verwendet.",
+        "extra": " Diese Königreichkarte ist eine Punktekarte, keine Aktionskarte. Sie hat bis zum Ende des Spiels keine Funktion. Bei der Wertung zählt sie 2 <VP> für je volle 5 Karten mit unterschiedlichem Namen im gesamten Kartensatz (Nachziehstapel, Ablagestapel und Handkarten) des Spielers. Bei Spielende suchst du aus deinem gesamten Kartensatz je eine Karte jedes Namens heraus. Diese Karten zählst du und teilst die Anzahl durch 5. Das Ergebnis (abgerundet) multipliziert mit 2 ergibt die Punkte. Hast du 0-4 Karten mit unterschiedlichem Namen erhältst du keine Punkte, für 5-9 Karten 2 <VP>, für 10-14 Karten 4 <VP> usw.<line>Bei 2 Spielern: 8 Karten, bei 3 oder mehr Spielern: 12 Karten.",
         "name": "Festplatz"
     },
     "Faithful Hound": {
@@ -1160,7 +1160,7 @@
     },
     "Farmland": {
         "description": "2 <*VP*><line>Wenn du diese Karte nimmst, entsorge eine deiner Handkarten und nimm eine Karte, die genau 2 Coin mehr kostet als die entsorgte Karte und die kein Fruchtbares Land ist.",
-        "extra": "Bei Spielende erhältst du 2 <VP> für jedes FRUCHTBARE LAND in deinem Kartensatz. Wenn du diese Karte nimmst, musst du eine Karte aus deiner Hand entsorgen. Nimm eine Karte vom Vorrat, die genau 2 Coin mehr kostet als die entsorgte Karte. Kannst du keine Karte entsorgen oder befindet sich keine Karte im Vorrat, die genau 2 Coin mehr kostet, nimmst du keine zusätzliche Karte. Du kannst dir damit kein FRUCHTBARES LAND nehmen.",
+        "extra": "Bei Spielende erhältst du 2 <VP> für jedes FRUCHTBARE LAND in deinem Kartensatz. Wenn du diese Karte nimmst, musst du eine Karte aus deiner Hand entsorgen. Nimm eine Karte vom Vorrat, die genau 2 Coin mehr kostet als die entsorgte Karte. Kannst du keine Karte entsorgen oder befindet sich keine Karte im Vorrat, die genau 2 Coin mehr kostet, nimmst du keine zusätzliche Karte. Du kannst dir damit kein FRUCHTBARES LAND nehmen.<line>Bei 2 Spielern: 8 Karten, bei 3 oder mehr Spielern: 12 Karten.",
         "name": "Fruchtbares Land"
     },
     "Farrier": {
@@ -1195,7 +1195,7 @@
     },
     "Feodum": {
         "description": "Wert 1 <VP> für je 3 Silber im eigenen Kartensatz (abgerundet). <line> Wenn du diese Karte entsorgst: Nimm dir 3 Silber.",
-        "extra": "Diese Königreichkarte ist eine Punktekarte, keine Aktionskarte. Sie hat bis zum Ende des Spiels keine Funktion. Bei der Wertung zählt sie 1 für je volle 3 Silber in deinem gesamten Kartensatz (Nachziehstapel, Ablagestapel und Handkarten). Bei Spielende suchst du aus deinem gesamten Kartensatz alle Silber heraus und zählst sie. Das Ergebnis durch 3 geteilt und abgerundet ergibt die Punkte. Im Spiel zu 3. und 4. werden 12 Karten Lehen verwendet, im Spiel zu 2. werden 8 Karten Lehen verwendet. Wenn du das Lehen entsorgst (egal ob in deinem eigenen Zug oder im Zug eines Mitspielers), nimmst du dir 3 Silber vom Vorrat und legst diese auf deinen Ablagestapel. Sind nicht mehr genug Silber im Vorrat, nimmst du dir nur so viele wie möglich.",
+        "extra": "Diese Karte ist eine Punktekarte und hat bis zum Ende des Spiels keine Funktion. Bei der Wertung zählt sie 1 <VP> für je volle 3 SILBER in deinem gesamten Kartensatz (Nachziehstapel, Ablagestapel und Handkarten). Bei Spielende suchst du aus deinem gesamten Kartensatz alle SILBER heraus und zählst sie. Das Ergebnis durch 3 geteilt und abgerundet ergibt die Punkte. Wenn du das Lehen entsorgst (egal ob in deinem eigenen Zug oder im Zug eines Mitspielers), nimmst du dir 3 SILBER vom Vorrat und legst diese auf deinen Ablagestapel. Sind nicht mehr genug SILBER im Vorrat, nimmst du dir nur so viele wie möglich.<line>Bei 2 Spielern: 8 Karten, bei 3 oder mehr Spielern: 12 Karten.",
         "name": "Lehen"
     },
     "Ferry": {
@@ -1375,7 +1375,7 @@
     },
     "Gardens": {
         "description": "Wert 1 <VP><br>für je 10 Karten (abgerundet) im eigenen Kartensatz.",
-        "extra": "Diese Karte ist die einzige Punktekarte unter den Königreichkarten. Sie hat bis zum Ende des Spiels keine Funktion. Bei der Wertung des Spiels erhält der Spieler, der diese Karte in seinem Kartensatz (Nachziehstapel, Handkarten und Ablagestapel) hat, für jeweils 10 Karten einen Siegpunkt. Es wird immer abgerundet, d.h. 39 Karten ergeben 3 Siegpunkte, ebenso wie 31 Karten 3 Siegpunkte ergeben. Wer mehrere GÄRTEN besitzt, erhält für jeden GARTEN die entsprechende Anzahl an Siegpunkten.",
+        "extra": "Diese Karte ist die einzige Punktekarte unter den Königreichkarten. Sie hat bis zum Ende des Spiels keine Funktion. Bei der Wertung des Spiels erhält der Spieler, der diese Karte in seinem Kartensatz (Nachziehstapel, Handkarten und Ablagestapel) hat, für jeweils 10 Karten (abgerundet) einen Siegpunkt. Wer mehrere GÄRTEN besitzt, erhält für jeden GARTEN die entsprechende Anzahl an Siegpunkten.<line>Bei 2 Spielern: 8 Karten, bei 3 oder mehr Spielern: 12 Karten.",
         "name": "Gärten"
     },
     "Garrison": {
@@ -1475,7 +1475,7 @@
     },
     "Great Hall": {
         "description": "+1 Karte<br>+1 Aktion<line>1 <*VP*>",
-        "extra": "Diese Karte ist zugleich eine Aktions- und eine Punktekarte. Wenn du sie ausspielst, ziehst du sofort eine Karte nach und darfst dann eine weitere Aktionskarte ausspielen. Bei Spielende ist die Karte 1 <VP> wert, wie ein Anwesen. Im Spiel zu 3. und zu 4. werden 12 Karten verwendet, im Spiel zu 2. werden 8 Karten verwendet.",
+        "extra": "Diese Karte ist zugleich eine Aktions- und eine Punktekarte. Wenn du sie ausspielst, ziehst du sofort eine Karte nach und darfst dann eine weitere Aktionskarte ausspielen. Bei Spielende ist die Karte 1 <VP> wert, wie ein Anwesen.<line>Bei 2 Spielern: 8 Karten, bei 3 oder mehr Spielern: 12 Karten.",
         "name": "Große Halle"
     },
     "Greed": {
@@ -1553,7 +1553,7 @@
     },
     "Harem": {
         "description": "2 <*COIN*><line>2 <*VP*>",
-        "extra": "Diese Karte ist zugleich eine Geld- und eine Punktekarte. Du kannst sie in der Kaufphase spielen, genau wie ein Silber. Bei Spielende ist der Harem 2 <VP> wert. Im Spiel zu 3. und zu 4. werden 12 Karten verwendet, im Spiel zu 2. werden 8 Karten verwendet.",
+        "extra": "Diese Karte ist zugleich eine Geld- und eine Punktekarte. Du kannst sie in der Kaufphase spielen, genau wie ein Silber. Bei Spielende ist der Harem 2 <VP> wert.<line>Bei 2 Spielern: 8 Karten, bei 3 oder mehr Spielern: 12 Karten.",
         "name": "Harem / Farm"
     },
     "Harvest": {
@@ -1802,7 +1802,7 @@
     },
     "Island": {
         "description": "Lege diese Karte und eine andere Karte aus deiner Hand offen zur Seite auf dein Tableau Insel. Nimm die Karten am Ende des Spiels zurück in deinen Kartenstapel.<line>2 <*VP*>",
-        "extra": "Die INSEL ist eine kombinierte Aktions- und Punktekarte. Sie kann in der Aktionsphase eingesetzt werden und bringt zusätzlich bei Spielende 2 Punkte. Wenn du deine erste INSEL nimmst oder kaufst, erhältst du ein Insel-Tableau und legst es vor dir ab. Immer wenn du eine INSEL ausspielst, legst du die ausgespielte INSEL und eine beliebige Handkarte offen auf dein Insel-Tableau. Dort verbleiben sie bis zum Spielende. Wenn du mindestens eine Karte auf der Hand hast, musst du eine Handkarte auf dein Insel- Tableau legen. Wenn du keine Karte auf der Hand hast, nachdem du die INSEL ausgespielt hast, legst du nur die INSEL auf das Tableau. Bei Spielende nimmst du alle Karten vom Insel-Tableau zu deinen Karten.",
+        "extra": "Die INSEL ist eine kombinierte Aktions- und Punktekarte. Sie kann in der Aktionsphase eingesetzt werden und bringt zusätzlich bei Spielende 2 <VP>. Wenn du deine erste INSEL nimmst oder kaufst, erhältst du ein Insel-Tableau und legst es vor dir ab. Immer wenn du eine INSEL ausspielst, legst du die ausgespielte INSEL und eine beliebige Handkarte offen auf dein Insel-Tableau. Dort verbleiben sie bis zum Spielende. Wenn du mindestens eine Karte auf der Hand hast, musst du eine Handkarte auf dein Insel-Tableau legen. Wenn du keine Karte auf der Hand hast, nachdem du die INSEL ausgespielt hast, legst du nur die INSEL auf das Tableau. Bei Spielende nimmst du alle Karten vom Insel-Tableau zu deinen Karten.<line>Bei 2 Spielern: 8 Karten, bei 3 oder mehr Spielern: 12 Karten.",
         "name": "Insel"
     },
     "Island Folk": {
@@ -2067,7 +2067,7 @@
     },
     "Marchland": {
         "description": "Wert 1 <VP> für je 3  Punktekarten im eigenen Kartensatz (abgerundet).<line>Wenn du diese Karte nimmst: +1 Kauf und lege beliebig viele deiner Handkarten ab für jeweils +1 Coin.",
-        "extra": "",
+        "extra": "Bei 2 Spielern: 8 Karten, bei 3 oder mehr Spielern: 12 Karten.",
         "name": "Grenzregion"
     },
     "Margrave": {
@@ -2157,7 +2157,7 @@
     },
     "Mill": {
         "description": "+1 Karte<br>+1 Aktion<br>Du darfst 2 Handkarten ablegen.<n>Wenn du das tust: +2 coin.<line>1 <*VP*>",
-        "extra": " Diese Karte ist eine kombinierte Aktions- und Punktekarte.<n>Als Punktekarte bringt sie beim Zählen der Punkte 1 .<n>Spielst du die MÜHLE als Aktionskarte aus, ziehst du 1 Karte und erhältst +1 Aktion.<n>Du darfst 2 Karten aus deiner Hand ablegen. Wenn du das tust, erhältst du +2 coin. Tust du das nicht (weil du zum Beispiel nicht genügend Karten auf der Hand hast), erhältst du nichts.<n>Nur, wenn du nicht mehr als eine Karte auf der Hand hast, darfst du genau eine Karte ablegen, erhältst dafür aber kein Geld.",
+        "extra": " Diese Karte ist eine kombinierte Aktions- und Punktekarte.<n>Als Punktekarte bringt sie 1 <VP>.<n>Spielst du die MÜHLE als Aktionskarte aus, ziehst du 1 Karte und erhältst +1 Aktion.<n>Du darfst 2 Karten aus deiner Hand ablegen. Wenn du das tust, erhältst du +2 coin. Tust du das nicht (weil du zum Beispiel nicht genügend Karten auf der Hand hast), erhältst du nichts.<n>Nur, wenn du nicht mehr als eine Karte auf der Hand hast, darfst du genau eine Karte ablegen, erhältst dafür aber kein Geld.<line>Bei 2 Spielern: 8 Karten, bei 3 oder mehr Spielern: 12 Karten.",
         "name": "Mühle"
     },
     "Miller": {
@@ -2327,7 +2327,7 @@
     },
     "Nobles": {
         "description": "Wähle eins: +3 Karten oder +2 Aktionen.<line>2 <*VP*>",
-        "extra": "Diese Karte ist zugleich eine Aktions- und eine Punktekarte. Wenn du sie ausspielst , kannst du wählen, 3 Karten nachzuziehen oder 2 zusätzliche Aktionen zu erhalten. Die beiden Anweisungen können jedoch nicht geteilt und gemischt werden. Bei Spielende sind die ADELIGEN 2 <VP> wert. Im Spiel zu 3. und zu 4. werden 12 Karten verwendet, im Spiel zu 2. werden 8 Karten verwendet.",
+        "extra": "Diese Karte ist zugleich eine Aktions- und eine Punktekarte. Wenn du sie ausspielst , kannst du wählen, 3 Karten nachzuziehen oder 2 zusätzliche Aktionen zu erhalten. Die beiden Anweisungen können jedoch nicht geteilt und gemischt werden. Bei Spielende sind die ADELIGEN 2 <VP> wert.<line>Bei 2 Spielern: 8 Karten, bei 3 oder mehr Spielern: 12 Karten.",
         "name": "Adelige"
     },
     "Nomad Camp": {
@@ -2397,7 +2397,7 @@
     },
     "Overgrown Estate": {
         "description": "0 <*VP*><line>Wenn du diese Karte entsorgst: +1 Karte.",
-        "extra": "Das VERFALLENE ANWESEN ist ein Unterschlupf und eine Aktionskarte. Es ist niemals im Vorrat. Das VERFALLENE ANWESEN ist eine Punktekarte mit dem Wert 0 <*VP*>. Wenn du diese Karte entsorgst, ziehst du sofort eine Karte nach, auch wenn du gerade eine andere Aktionskarte ausführst. Wenn du das VERFALLENE ANWESEN z.B. durch den ALTAR entsorgst, ziehst du zuerst eine Karte nach und nimmst dir danach eine Karte vom Vorrat. Du darfst das VERFALLENE ANWESEN nicht „freiwillig“ entsorgen, sondern benötigst wie üblich eine andere Karte mit der Anweisung, die dir erlaubt, eine Karte zu entsorgen.",
+        "extra": "Das VERFALLENE ANWESEN ist ein Unterschlupf und eine Aktionskarte. Es ist niemals im Vorrat. Das VERFALLENE ANWESEN ist eine Punktekarte mit dem Wert 0 <VP>. Wenn du diese Karte entsorgst, ziehst du sofort eine Karte nach, auch wenn du gerade eine andere Aktionskarte ausführst. Wenn du das VERFALLENE ANWESEN z.B. durch den ALTAR entsorgst, ziehst du zuerst eine Karte nach und nimmst dir danach eine Karte vom Vorrat. Du darfst das VERFALLENE ANWESEN nicht „freiwillig“ entsorgen, sondern benötigst wie üblich eine andere Karte mit der Anweisung, die dir erlaubt, eine Karte zu entsorgen.",
         "name": "Verfallenes Anwesen"
     },
     "Overlord": {
@@ -2680,7 +2680,7 @@
     },
     "Province": {
         "description": "6 <*VP*>",
-        "extra": "Bei 6 Spielern: 18 Provinzen, Bei 5 Spielern: 15 Provinzen, Bei 3 und 4 Spielern: 12 Provinzen, Bei 2 Spielern: 8 Provinzen",
+        "extra": "Bei 2 Spielern: 8 Karten, bei 3 und 4 Spielern: 12 Karten, bei 5 Spielern: 15 Karten, bei 6 Spielern: 18 Karten.",
         "name": "Provinz"
     },
     "Pursue": {
@@ -3174,7 +3174,7 @@
     },
     "Silk Road": {
         "description": "Wert 1 <VP><br>für je 4 Punktekarten im eigenen Kartensatz (abgerundet).",
-        "extra": "Diese Karte ist eine Punktekarte und hat bis zum Ende des Spiels keine Funktion. Bei Spielende zählt jeder Spieler alle Punktekarten (inkl. dieser SEIDENSTRASSE) in seinem Kartensatz (Nachziehstapel, Handkarten und Ablagestapel sowie evtl. zur Seite gelegte Karten). Diese Anzahl durch 4 dividiert (eventueller Rest bleibt unberücksichtigt) ist der Wert jeder SEIDENSTRASSE des Spielers. So erhält ein Spieler mit 4 Punktekarten genauso 1 <VP> wie ein Spieler mit 7 Punktekarten, Spieler mit 8-11 Punktekarten erhalten 2 <VP> usw.",
+        "extra": "Diese Karte ist eine Punktekarte und hat bis zum Ende des Spiels keine Funktion. Bei Spielende zählt jeder Spieler alle Punktekarten (inkl. dieser SEIDENSTRASSE) in seinem Kartensatz (Nachziehstapel, Handkarten und Ablagestapel sowie evtl. zur Seite gelegte Karten). Diese Anzahl durch 4 dividiert (abgerundet) ist der Wert jeder SEIDENSTRASSE des Spielers. So erhält ein Spieler mit 4 Punktekarten genauso 1 <VP> wie ein Spieler mit 7 Punktekarten, Spieler mit 8-11 Punktekarten erhalten 2 <VP> usw.<line>Bei 2 Spielern: 8 Karten, bei 3 oder mehr Spielern: 12 Karten.",
         "name": "Seidenstraße"
     },
     "Silos": {
@@ -3748,7 +3748,7 @@
     },
     "Tunnel": {
         "description": "2 <*VP*><line>Wenn du diese Karte außerhalb der Aufräumphase ablegst, darfst du sie aufdecken, um ein Gold zu nehmen.",
-        "extra": "Diese Karte ist sowohl eine Punktekarte als auch eine Reaktionskarte. Wenn du durch eine Anweisung auf einer Karte (egal ob in deinem Zug oder dem Zug eines Mitspielers/einer Mitspielerin) gezwungen wirst, eine Karte außerhalb der normalen Aufräumphase abzulegen und du dich für einen TUNNEL entscheidest, darfst du diesen aufdecken, bevor du ihn ablegst. Wenn du das tust, nimm ein GOLD vom Vorrat und lege dieses auf deinen Ablagestapel.<br>Wenn der TUNNEL normalerweise nicht aufgedeckt würde (z.B. durch den KARTOGRAPHEN), musst du ihn aufdecken, um dir ein GOLD zu nehmen. Du musst den TUNNEL nicht aufdecken (und dementsprechend auch kein GOLD nehmen), wenn du ihn ablegst. Die Reaktion wird nicht ausgelöst, wenn du die Karte auf deinen Ablagestapel legst, ohne sie aufzudecken. Du kannst die Karte nicht aufdecken, wenn du sie gerade genommen oder gekauft hast. Du kannst den TUNNEL auch nicht aufdecken, wenn du z.B. durch den KANZLER (Dominion - Basisspiel) deinen Nachziehstapel ablegst oder wenn durch die BESESSENHEIT (Dominion - Die Alchemisten) entsorgte Karten auf deinen Ablagestapel gelegt werden. Die Reaktion setzt auch nicht ein, wenn du den TUNNEL regulär in der Aufräumphase ablegst.",
+        "extra": "Diese Karte ist sowohl eine Punktekarte als auch eine Reaktionskarte. Wenn du durch eine Anweisung auf einer Karte (egal ob in deinem Zug oder dem Zug eines Mitspielers/einer Mitspielerin) gezwungen wirst, eine Karte außerhalb der normalen Aufräumphase abzulegen und du dich für einen TUNNEL entscheidest, darfst du diesen aufdecken, bevor du ihn ablegst. Wenn du das tust, nimm ein GOLD vom Vorrat und lege dieses auf deinen Ablagestapel.<br>Wenn der TUNNEL normalerweise nicht aufgedeckt würde (z.B. durch den KARTOGRAPHEN), musst du ihn aufdecken, um dir ein GOLD zu nehmen. Du musst den TUNNEL nicht aufdecken (und dementsprechend auch kein GOLD nehmen), wenn du ihn ablegst. Die Reaktion wird nicht ausgelöst, wenn du die Karte auf deinen Ablagestapel legst, ohne sie aufzudecken. Du kannst die Karte nicht aufdecken, wenn du sie gerade genommen oder gekauft hast. Du kannst den TUNNEL auch nicht aufdecken, wenn du z.B. durch den KANZLER (Dominion - Basisspiel) deinen Nachziehstapel ablegst oder wenn durch die BESESSENHEIT (Dominion - Die Alchemisten) entsorgte Karten auf deinen Ablagestapel gelegt werden. Die Reaktion setzt auch nicht ein, wenn du den TUNNEL regulär in der Aufräumphase ablegst.<line>Bei 2 Spielern: 8 Karten, bei 3 oder mehr Spielern: 12 Karten.",
         "name": "Tunnel"
     },
     "Underling": {
@@ -3828,7 +3828,7 @@
     },
     "Vineyard": {
         "description": "Wert 1 <VP> für je 3 Aktionskarten im eigenen Kartensatz (abgerundet).",
-        "extra": "Diese Karte ist eine Punktekarte und hat bis zum Ende des Spiels keine Funktion. Bei Spielende erhält der Spieler, der diese Karte in seinem Kartensatz (Nachziehstapel, Ablagestapel und Handkarten) hat, für jeweils 3 Aktionskarten (auch kombinierte Aktionskarten) 1 Siegpunkt. Es wird immer abgerundet, d.h. wer z.B. 12, 13 oder 14 Aktionskarten besitzt, erhält 4 Siegpunkte. Wer mehrere WEINBERGE besitzt, erhält für jeden WEINBERG die entsprechende Anzahl Siegpunkte.",
+        "extra": "Diese Karte ist eine Punktekarte und hat bis zum Ende des Spiels keine Funktion. Bei Spielende erhält der Spieler, der diese Karte in seinem Kartensatz (Nachziehstapel, Ablagestapel und Handkarten) hat, für jeweils 3 Aktionskarten (auch kombinierte Aktionskarten) 1 <VP>. Es wird immer abgerundet, d.h. wer z.B. 12, 13 oder 14 Aktionskarten besitzt, erhält 4 <VP>. Wer mehrere WEINBERGE besitzt, erhält für jeden WEINBERG die entsprechende Anzahl Siegpunkte.<line>Bei 2 Spielern: 8 Karten, bei 3 oder mehr Spielern: 12 Karten.",
         "name": "Weinberg"
     },
     "Voyage": {
